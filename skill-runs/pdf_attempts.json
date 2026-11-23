@@ -3558,5 +3558,40 @@
     "note": "论文含低功耗蓝牙拒绝服务攻击复现实验。网站刊载防御侧总结与 DOI，原件保留在本地。",
     "evidence": "skill-runs/gap_2026-11-21/PDF交付报告.md",
     "source_pdf_sha256": "9030cf2e539a6f6cde062ac771965415d341307beee3dafa6d29c702f7a93b88"
+  },
+  "10.1016/j.cose.2026.105234": {
+    "date": "2026-11-23",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "source_pdf_sha256": "cf84bc75952d509e460aa053b9c4fe82aaacaedbe063fce1dbad5e52b49bb2ce"
+  },
+  "10.1016/j.cose.2026.105253": {
+    "date": "2026-11-23",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "source_pdf_sha256": "272c4a4f4d65d4bcbaa16a967a539f865616dc861e907a0b5515e82a768c58f2"
+  },
+  "10.1016/j.cose.2026.105254": {
+    "date": "2026-11-23",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "source_pdf_sha256": "c9e9432c6896752a90cb08256fe79e1d9ae61307bc56f3d60ceb14cf22c71d6b"
+  },
+  "10.1007/s10207-026-01360-9": {
+    "date": "2026-11-23",
+    "reason": "no-file",
+    "note": "网站提供防御侧全文总结与 DOI。含攻击复现相关技术内容的原件保留在本地。",
+    "evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "source_pdf_sha256": "2272009bf8bba0268b5c6016ab6821b2f3078f34d0956d8a59d616502108de7a"
+  },
+  "10.1145/3871040": {
+    "date": "2026-11-23",
+    "reason": "no-file",
+    "note": "网站提供防御侧全文总结与 DOI。含攻击复现相关技术内容的原件保留在本地。",
+    "evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "source_pdf_sha256": "cce9debeeae3fffcdd8b78c75438327f86f0fb80641317a2241385dcfce2f79f"
   }
 }

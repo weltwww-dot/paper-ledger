@@ -1748,8 +1748,8 @@
     "new_crossref_volume_signal": false
   },
   {
-    "source_seen_this_run": true,
-    "metadata_seen_this_update": true,
+    "source_seen_this_run": false,
+    "metadata_seen_this_update": false,
     "new_since_previous_collection": false,
     "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
@@ -1880,8 +1880,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -1999,8 +1999,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -6577,8 +6577,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.cose.2026.105232",
     "title": "PsyCoPass: A large-scale empirical analysis of cognitive and linguistic structures in password construction",
     "source": "Computers & Security",
@@ -6690,88 +6690,10 @@
     }
   },
   {
-    "doi": "10.1016/j.cose.2026.105234",
-    "title": "A Metadata-Driven Adaptive Cybersecurity Protector for Small and Medium-Sized Enterprises: Event-Driven Profile Updating Evaluated in Metaverse-Enabled Scenarios",
-    "source": "Computers & Security",
-    "published": "2026-11",
-    "date": "2026-11",
-    "date_precision": "month",
-    "published_online": null,
-    "year": 2026,
-    "publication_date_source": "crossref-published-or-issued",
-    "date_verified": false,
-    "date_evidence": {
-      "published-online": null,
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "published-print": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "created": {
-        "date-parts": [
-          [
-            2026,
-            11,
-            5
-          ]
-        ],
-        "date-time": "2026-11-05T17:24:15Z",
-        "timestamp": 1793899455000
-      }
-    },
-    "collection_sources": [
-      "crossref"
-    ],
-    "authors": [
-      "Olga Torstensson",
-      "Dmytro Prokopovych-Tkachenko",
-      "Saltanat Adilzhanova",
-      "Bakytgul Ilessova",
-      "Zhansaya Duisenbekkyzy"
-    ],
-    "publisher_page": "https://linkinghub.elsevier.com/retrieve/pii/S0167404826004104",
-    "source_seen_this_run": false,
-    "metadata_seen_this_update": false,
-    "last_seen": "2026-11-11",
-    "last_metadata_collection_date": "2026-11-11",
-    "new_since_previous_collection": false,
-    "pdf_attempted_this_update": false,
-    "organizer_requested_pdf": false,
-    "required_pdf_version": "publisher_version_of_record",
-    "document_type_verified": false,
-    "month_eligible": true,
-    "queue_group": "uncollected_month_eligible",
-    "pdf_status": "journal_preproof_not_vor",
-    "next_action": "已核实Journal Pre-proof。取得并校验出版社正式正文后交整理agent入库。",
-    "last_pdf_attempt_date": "2026-11-06",
-    "pdf_attempt_actor": "external_pdf_agent",
-    "crossref_single_work_checked_this_run": false,
-    "new_crossref_volume_signal": false
-  },
-  {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -6784,8 +6706,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -6890,8 +6812,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -6904,8 +6826,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -7014,8 +6936,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.cose.2026.105250",
     "title": "A deterministic control-theoretic framework for resilient resource orchestration in 6G network slicing",
     "source": "Computers & Security",
@@ -7130,8 +7052,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.cose.2026.105251",
     "title": "MetaScanner: An empirical study and proactive defense against deceptive UI attacks in social VR",
     "source": "Computers & Security",
@@ -7179,7 +7101,7 @@
         "timestamp": 1794878635000
       }
     },
-    "openalex_publication_date": null,
+    "openalex_publication_date": "2026-11-17",
     "date_verified": false,
     "publisher_page": "https://linkinghub.elsevier.com/retrieve/pii/S016740482600427X",
     "authors": [
@@ -7192,10 +7114,12 @@
       "Jinwoo Kim"
     ],
     "collection_sources": [
-      "crossref"
+      "crossref",
+      "openalex"
     ],
     "discovery_modes": [
-      "created"
+      "created",
+      "openalex"
     ],
     "required_pdf_version": "publisher_version_of_record",
     "month_eligible": true,
@@ -7258,8 +7182,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -7364,133 +7288,13 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
-    "organizer_requested_pdf": false,
-    "crossref_single_work_checked_this_run": false,
-    "new_crossref_volume_signal": false,
-    "doi": "10.1016/j.cose.2026.105253",
-    "title": "Towards an AI-assisted adaptive multi-signature architecture for critical scenarios",
-    "source": "Computers & Security",
-    "collection_sources": [
-      "crossref"
-    ],
-    "discovery_modes": [
-      "created"
-    ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
-    "required_pdf_version": "publisher_version_of_record",
-    "latest_metadata_date_evidence": {
-      "published-online": null,
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "published-print": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "created": {
-        "date-parts": [
-          [
-            2026,
-            11,
-            19
-          ]
-        ],
-        "date-time": "2026-11-19T16:09:22Z",
-        "timestamp": 1795104562000
-      }
-    },
-    "date": "2026-11",
-    "published": "2026-11",
-    "published_online": null,
-    "year": 2026,
-    "date_precision": "month",
-    "publication_date_source": "crossref-published",
-    "date_verified": false,
-    "date_evidence": {
-      "published-online": null,
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "published-print": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "created": {
-        "date-parts": [
-          [
-            2026,
-            11,
-            19
-          ]
-        ],
-        "date-time": "2026-11-19T16:09:22Z",
-        "timestamp": 1795104562000
-      }
-    },
-    "publisher_page": "https://linkinghub.elsevier.com/retrieve/pii/S0167404826004293",
-    "authors": [
-      "Cristina Alcaraz",
-      "Davide Ferraris",
-      "Hector Guzman",
-      "Javier Lopez"
-    ],
-    "month_eligible": true,
-    "queue_group": "new_research",
-    "pdf_status": "journal_preproof_not_vor",
-    "next_action": "已有预印稿，等待正式版后核验。",
-    "last_pdf_attempt_date": "2026-11-21",
-    "pdf_attempt_evidence": "skill-runs/gap_2026-11-21/PDF交付报告.md",
-    "pdf_attempt_reason": "version_not_final",
-    "local_nonfinal_pdf_sha256": "4d0bdec4d2f9525ebfdc9dee3ddb4f0cd38d150e8e40417820273865c3aa0603",
-    "local_nonfinal_pdf_pages": 27
-  },
-  {
-    "source_seen_this_run": true,
-    "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
     "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.cose.2026.105255",
     "title": "A Survey of Multi-Agent Formation Control Under Attacks",
     "source": "Computers & Security",
@@ -7597,8 +7401,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -7611,8 +7415,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -7719,8 +7523,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -7733,8 +7537,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -26840,6 +26644,122 @@
     "new_crossref_volume_signal": false
   },
   {
+    "source_seen_this_run": true,
+    "metadata_seen_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": true,
+    "organizer_requested_pdf": false,
+    "crossref_single_work_checked_this_run": false,
+    "new_crossref_volume_signal": false,
+    "doi": "10.1109/tnnls.2026.3744783",
+    "title": "The Multiclass Score-Oriented Loss (MultiSOL) on the Simplex",
+    "source": "IEEE Transactions on Neural Networks and Learning Systems",
+    "collection_sources": [
+      "crossref",
+      "openalex"
+    ],
+    "discovery_modes": [
+      "created",
+      "openalex"
+    ],
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
+    "required_pdf_version": "publisher_version_of_record",
+    "latest_metadata_date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:22:04Z",
+        "timestamp": 1795206124000
+      }
+    },
+    "date": "2026-11",
+    "published": "2026-11",
+    "published_online": null,
+    "year": 2026,
+    "date_precision": "month",
+    "publication_date_source": "openalex-publication-month",
+    "date_verified": false,
+    "date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:22:04Z",
+        "timestamp": 1795206124000
+      }
+    },
+    "publisher_page": "https://ieeexplore.ieee.org/document/11808517/",
+    "authors": [
+      "Francesco Marchetti",
+      "Edoardo Legnaro",
+      "Sabrina Guastavino"
+    ],
+    "month_eligible": true,
+    "queue_group": "new_research",
+    "next_action": "本地已有 IEEE early-access，须核官网首发证据并等待正式版。",
+    "openalex_publication_date": "2026-11-20",
+    "pdf_status": "ieee_early_access_not_vor",
+    "last_pdf_attempt_date": "2026-11-23",
+    "pdf_attempt_evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "pdf_attempt_reason": "version_not_final",
+    "local_nonfinal_pdf_sha256": "0e348035360a0c3c4170208eea173caa7c89041b4014a866fe86453d22da2a52",
+    "local_nonfinal_pdf_pages": 12
+  },
+  {
     "source_seen_this_run": false,
     "metadata_seen_this_update": false,
     "new_since_previous_collection": false,
@@ -27486,7 +27406,7 @@
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -27501,8 +27421,8 @@
       "created",
       "openalex"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -27836,8 +27756,248 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "doi": "10.1109/tnnls.2026.3750191",
+    "title": "UATP: An Unsupervised Adaptive Transferable Predictor for Cross-Task and Cross-Space Neural Architecture Search",
+    "source": "IEEE Transactions on Neural Networks and Learning Systems",
+    "collection_sources": [
+      "crossref",
+      "openalex"
+    ],
+    "discovery_modes": [
+      "created",
+      "openalex"
+    ],
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
+    "required_pdf_version": "publisher_version_of_record",
+    "latest_metadata_date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2026-11-19T20:28:34Z",
+        "timestamp": 1795120114000
+      }
+    },
+    "date": "2026-11",
+    "published": "2026-11",
+    "published_online": null,
+    "year": 2026,
+    "date_precision": "month",
+    "publication_date_source": "openalex-publication-month",
+    "date_verified": false,
+    "date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2026-11-19T20:28:34Z",
+        "timestamp": 1795120114000
+      }
+    },
+    "publisher_page": "https://ieeexplore.ieee.org/document/11806122/",
+    "authors": [
+      "Yifan Wang",
+      "Boyu Hou",
+      "Xuefeng Chen",
+      "Jing Tang",
+      "Jie Li",
+      "Liang Feng",
+      "Kay Chen Tan"
+    ],
+    "month_eligible": true,
+    "queue_group": "new_research",
+    "next_action": "本地已有 IEEE early-access，须核官网首发证据并等待正式版。",
+    "openalex_publication_date": "2026-11-19",
+    "pdf_status": "ieee_early_access_not_vor",
+    "last_pdf_attempt_date": "2026-11-23",
+    "pdf_attempt_evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "pdf_attempt_reason": "version_not_final",
+    "local_nonfinal_pdf_sha256": "129a650486ef496cde262d27df92c69f66485f7ae6b89626d6db3c985133694f",
+    "local_nonfinal_pdf_pages": 15
+  },
+  {
+    "source_seen_this_run": true,
+    "metadata_seen_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": true,
+    "organizer_requested_pdf": false,
+    "crossref_single_work_checked_this_run": false,
+    "new_crossref_volume_signal": false,
+    "doi": "10.1109/tnnls.2026.3750413",
+    "title": "CA-PTP: Consistency-Aware Pedestrian Trajectory Prediction for Varying Crowd Densities",
+    "source": "IEEE Transactions on Neural Networks and Learning Systems",
+    "collection_sources": [
+      "crossref",
+      "openalex"
+    ],
+    "discovery_modes": [
+      "created",
+      "openalex"
+    ],
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
+    "required_pdf_version": "publisher_version_of_record",
+    "latest_metadata_date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:25:38Z",
+        "timestamp": 1795206338000
+      }
+    },
+    "date": "2026-11",
+    "published": "2026-11",
+    "published_online": null,
+    "year": 2026,
+    "date_precision": "month",
+    "publication_date_source": "openalex-publication-month",
+    "date_verified": false,
+    "date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:25:38Z",
+        "timestamp": 1795206338000
+      }
+    },
+    "publisher_page": "https://ieeexplore.ieee.org/document/11806901/",
+    "authors": [
+      "Huichao Sun",
+      "Dianjie Lu",
+      "Chuanyang Zhang",
+      "Xiangyu Wang",
+      "Xiao Hong",
+      "Zhuoran Zheng",
+      "Guijuan Zhang"
+    ],
+    "month_eligible": true,
+    "queue_group": "new_research",
+    "next_action": "本地已有 IEEE early-access，须核官网首发证据并等待正式版。",
+    "openalex_publication_date": "2026-11-20",
+    "pdf_status": "ieee_early_access_not_vor",
+    "last_pdf_attempt_date": "2026-11-23",
+    "pdf_attempt_evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "pdf_attempt_reason": "version_not_final",
+    "local_nonfinal_pdf_sha256": "9a2bf109f49d5f1601080ef9d48f9552f05eab068ee3f053ee01d774258dc740",
+    "local_nonfinal_pdf_pages": 15
+  },
+  {
+    "source_seen_this_run": true,
+    "metadata_seen_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
+    "organizer_requested_pdf": false,
+    "crossref_single_work_checked_this_run": false,
+    "new_crossref_volume_signal": false,
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1109/tnnls.2026.3750877",
     "title": "Model-Free Predefined-Time Pose Synchronized Tracking Control for Robotic Manipulators Using Fuzzy Adaptive Zeroing Neurodynamics",
     "source": "IEEE Transactions on Neural Networks and Learning Systems",
@@ -27942,6 +28102,123 @@
     "pdf_attempt_evidence": "skill-runs/gap_2026-11-21/PDF交付报告.md",
     "pdf_attempt_reason": "version_not_final",
     "local_nonfinal_pdf_sha256": "064788640265f05901d550dbbd39b30f9bd7c2a9a25ca1a86c009dc8da8a1570",
+    "local_nonfinal_pdf_pages": 15
+  },
+  {
+    "source_seen_this_run": true,
+    "metadata_seen_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": true,
+    "organizer_requested_pdf": false,
+    "crossref_single_work_checked_this_run": false,
+    "new_crossref_volume_signal": false,
+    "doi": "10.1109/tnnls.2026.3751564",
+    "title": "Hierarchical Probabilistic Intention Inference in Partially Observable Environments",
+    "source": "IEEE Transactions on Neural Networks and Learning Systems",
+    "collection_sources": [
+      "crossref",
+      "openalex"
+    ],
+    "discovery_modes": [
+      "created",
+      "openalex"
+    ],
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
+    "required_pdf_version": "publisher_version_of_record",
+    "latest_metadata_date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:25:16Z",
+        "timestamp": 1795206316000
+      }
+    },
+    "date": "2026-11",
+    "published": "2026-11",
+    "published_online": null,
+    "year": 2026,
+    "date_precision": "month",
+    "publication_date_source": "openalex-publication-month",
+    "date_verified": false,
+    "date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:25:16Z",
+        "timestamp": 1795206316000
+      }
+    },
+    "publisher_page": "https://ieeexplore.ieee.org/document/11808516/",
+    "authors": [
+      "Yuxin Lin",
+      "Seyede Fatemeh Ghoreishi",
+      "Tian Lan",
+      "Mahdi Imani"
+    ],
+    "month_eligible": true,
+    "queue_group": "new_research",
+    "next_action": "本地已有 IEEE early-access，须核官网首发证据并等待正式版。",
+    "openalex_publication_date": "2026-11-20",
+    "pdf_status": "ieee_early_access_not_vor",
+    "last_pdf_attempt_date": "2026-11-23",
+    "pdf_attempt_evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "pdf_attempt_reason": "version_not_final",
+    "local_nonfinal_pdf_sha256": "582472d57b2b08591d6cd79dbbf521707b844f45bb5126f4b06bc4ae07fcd503",
     "local_nonfinal_pdf_pages": 15
   },
   {
@@ -47561,8 +47838,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1109/tpami.2026.3754040",
     "title": "When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning",
     "source": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
@@ -47676,7 +47953,7 @@
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -47691,8 +47968,8 @@
       "created",
       "openalex"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -47795,7 +48072,7 @@
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -47810,8 +48087,8 @@
       "created",
       "openalex"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -47915,7 +48192,7 @@
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -47930,8 +48207,8 @@
       "created",
       "openalex"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -48036,12 +48313,12 @@
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1109/tpami.2026.3755075",
     "title": "A Neuro-symbolic Framework under Statistical Relational Learning",
     "source": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
@@ -48155,7 +48432,7 @@
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -48170,8 +48447,8 @@
       "created",
       "openalex"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -48272,6 +48549,122 @@
     "pdf_attempt_reason": "version_not_final",
     "local_nonfinal_pdf_sha256": "b24716ab06466cba1f5215e55107f8e896d9fbb9a9d20b917ac1823e54e2df11",
     "local_nonfinal_pdf_pages": 15
+  },
+  {
+    "source_seen_this_run": true,
+    "metadata_seen_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": true,
+    "organizer_requested_pdf": false,
+    "crossref_single_work_checked_this_run": false,
+    "new_crossref_volume_signal": false,
+    "doi": "10.1109/tpami.2026.3755542",
+    "title": "Retrieval-Augmented Task-Aware Transformer for Video Procedure Learning",
+    "source": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "collection_sources": [
+      "crossref",
+      "openalex"
+    ],
+    "discovery_modes": [
+      "created",
+      "openalex"
+    ],
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
+    "required_pdf_version": "publisher_version_of_record",
+    "latest_metadata_date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:20:32Z",
+        "timestamp": 1795206032000
+      }
+    },
+    "date": "2026-11",
+    "published": "2026-11",
+    "published_online": null,
+    "year": 2026,
+    "date_precision": "month",
+    "publication_date_source": "openalex-publication-month",
+    "date_verified": false,
+    "date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T20:20:32Z",
+        "timestamp": 1795206032000
+      }
+    },
+    "publisher_page": "https://ieeexplore.ieee.org/document/11806137/",
+    "authors": [
+      "Dejie Yang",
+      "Minghang Zheng",
+      "Yang Liu"
+    ],
+    "month_eligible": true,
+    "queue_group": "new_research",
+    "next_action": "本地已有 IEEE early-access，须核官网首发证据并等待正式版。",
+    "openalex_publication_date": "2026-11-20",
+    "pdf_status": "ieee_early_access_not_vor",
+    "last_pdf_attempt_date": "2026-11-23",
+    "pdf_attempt_evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "pdf_attempt_reason": "version_not_final",
+    "local_nonfinal_pdf_sha256": "35b9d297166a29f79878bc8793ecbf5e8a973eb48c6e388f8c6adce428d9d6f2",
+    "local_nonfinal_pdf_pages": 18
   },
   {
     "doi": "10.1007/s10207-026-01279-1",
@@ -49060,8 +49453,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1007/s10207-026-01355-6",
     "title": "AI cyber range: advancing education and training in adversarial and robust AI",
     "source": "International Journal of Information Security",
@@ -49125,9 +49518,9 @@
       "publisher"
     ],
     "discovery_modes": [
-      "publication",
       "created",
-      "openalex"
+      "openalex",
+      "publication"
     ],
     "required_pdf_version": "publisher_version_of_record",
     "publisher_evidence": "skill-runs/update_2026-11-18/s10207-026-01355-6.html",
@@ -49850,8 +50243,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1177/0926227x261509538",
     "title": "SSCS: Secure and self-authenticating coverless steganography via DDIM and reversible data hiding",
     "source": "Journal of Computer Security",
@@ -49916,9 +50309,9 @@
       "openalex"
     ],
     "discovery_modes": [
-      "publication",
       "created",
-      "openalex"
+      "openalex",
+      "publication"
     ],
     "required_pdf_version": "publisher_version_of_record",
     "month_eligible": true,
@@ -49970,8 +50363,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -49983,12 +50376,12 @@
       "openalex"
     ],
     "discovery_modes": [
-      "publication",
       "created",
-      "openalex"
+      "openalex",
+      "publication"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": {
@@ -50099,8 +50492,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -50113,13 +50506,12 @@
       "publisher"
     ],
     "discovery_modes": [
-      "publication",
       "created",
       "openalex",
-      "publisher"
+      "publication"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": {
@@ -51174,8 +51566,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1007/s10994-026-07203-x",
     "title": "Joint Privacy and Ownership Protection for Federated Medical Imaging Models",
     "source": "Machine Learning",
@@ -51251,9 +51643,9 @@
       "publisher"
     ],
     "discovery_modes": [
-      "publication",
       "created",
-      "openalex"
+      "openalex",
+      "publication"
     ],
     "required_pdf_version": "publisher_version_of_record",
     "publisher_evidence": "skill-runs/update_2026-11-18/s10994-026-07203-x.html",
@@ -53157,8 +53549,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1038/s42256-026-01327-4",
     "title": "Interpretable distance-resolved graph learning for cancer gene priority screening",
     "source": "Nature Machine Intelligence",
@@ -53226,9 +53618,9 @@
       "publisher"
     ],
     "discovery_modes": [
-      "publication",
       "created",
-      "openalex"
+      "openalex",
+      "publication"
     ],
     "required_pdf_version": "publisher_version_of_record",
     "publisher_evidence": "skill-runs/update_2026-11-18/s42256-026-01327-4.html",
@@ -53494,7 +53886,7 @@
     "last_metadata_collection_date": "2026-11-18",
     "date_verified": true,
     "new_since_previous_collection": false,
-    "pdf_attempted_this_update": true,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "required_pdf_version": "publisher_version_of_record",
     "document_type": "Article",
@@ -53514,8 +53906,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -53524,15 +53916,16 @@
     "source": "Nature Machine Intelligence",
     "collection_sources": [
       "crossref",
+      "openalex",
       "publisher"
     ],
     "discovery_modes": [
-      "publication",
       "created",
-      "publisher"
+      "openalex",
+      "publication"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": {
@@ -53642,7 +54035,8 @@
     "last_pdf_attempt_date": "2026-11-21",
     "pdf_attempt_evidence": "skill-runs/gap_2026-11-21/PDF交付报告.md",
     "pdf_attempt_reason": "blocked",
-    "latest_pdf_issue": "Nature 落地页为订阅预览，PDF 地址返回 HTML（296344 字节）。"
+    "latest_pdf_issue": "Nature 落地页为订阅预览，PDF 地址返回 HTML（296344 字节）。",
+    "openalex_publication_date": "2026-11-20"
   },
   {
     "doi": "10.1016/j.neunet.2026.108653",
@@ -65633,8 +66027,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109834",
     "title": "An Intelligent Dual-Agent Reinforcement Learning Framework for DDoS Attack Detection",
     "source": "Neural Networks",
@@ -65824,8 +66218,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109873",
     "title": "Oscillatory basal ganglia network to understand aberrant timing behaviors in Parkinson’s disease and Schizophrenia",
     "source": "Neural Networks",
@@ -65941,8 +66335,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109876",
     "title": "Multi-Rhythm Metastability Quantization Network for Motor Imagery Decoding: Insights from Neural Dynamics",
     "source": "Neural Networks",
@@ -66069,8 +66463,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -66414,8 +66808,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109901",
     "title": "ClassifierAlign: Unsupervised multi-label image classification via training-free vision-language classifier alignment",
     "source": "Neural Networks",
@@ -66527,8 +66921,8 @@
     }
   },
   {
-    "source_seen_this_run": true,
-    "metadata_seen_this_update": true,
+    "source_seen_this_run": false,
+    "metadata_seen_this_update": false,
     "new_since_previous_collection": false,
     "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
@@ -66646,8 +67040,8 @@
     }
   },
   {
-    "source_seen_this_run": true,
-    "metadata_seen_this_update": true,
+    "source_seen_this_run": false,
+    "metadata_seen_this_update": false,
     "new_since_previous_collection": false,
     "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
@@ -66772,8 +67166,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109927",
     "title": "A Delay-Compensating Predictor Zeroing Neural Network with Predefined-Time Convergence for Chaotic System Synchronization with Communication Delay",
     "source": "Neural Networks",
@@ -66887,8 +67281,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109928",
     "title": "The Generalist Brain Module: Module Repetition in Neural Networks in Light of the Minicolumn Hypothesis",
     "source": "Neural Networks",
@@ -67001,10 +67395,10 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109929",
-    "title": "LA-THP: Link-Activity Topological Hawkes Processes for Learning Labeled Granger Causal Graphs on Topological Event Sequences",
+    "title": "LA-THP: Link-activity topological Hawkes processes for learning labeled granger causal graphs on topological event sequences",
     "source": "Neural Networks",
     "published": "2026-11",
     "date": "2026-11",
@@ -67050,7 +67444,7 @@
         "timestamp": 1794932724000
       }
     },
-    "openalex_publication_date": null,
+    "openalex_publication_date": "2026-11-17",
     "date_verified": false,
     "publisher_page": "https://linkinghub.elsevier.com/retrieve/pii/S0893608026013845",
     "authors": [
@@ -67059,10 +67453,12 @@
       "Zhifeng Hao"
     ],
     "collection_sources": [
-      "crossref"
+      "crossref",
+      "openalex"
     ],
     "discovery_modes": [
-      "created"
+      "created",
+      "openalex"
     ],
     "required_pdf_version": "publisher_version_of_record",
     "month_eligible": true,
@@ -67074,24 +67470,24 @@
       "published": {
         "date-parts": [
           [
-            2026,
-            11
+            2027,
+            2
           ]
         ]
       },
       "issued": {
         "date-parts": [
           [
-            2026,
-            11
+            2027,
+            2
           ]
         ]
       },
       "published-print": {
         "date-parts": [
           [
-            2026,
-            11
+            2027,
+            2
           ]
         ]
       },
@@ -67125,8 +67521,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -67232,8 +67628,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -67246,8 +67642,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -67366,8 +67762,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -67475,8 +67871,8 @@
   {
     "source_seen_this_run": true,
     "metadata_seen_this_update": true,
-    "new_since_previous_collection": true,
-    "pdf_attempted_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
@@ -67489,8 +67885,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -67611,8 +68007,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -67724,6 +68120,130 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
+    "doi": "10.1016/j.neunet.2026.109935",
+    "title": "Causal Brain Connectivity Based on Quadratic Convergent Cross Mapping (QCCM) Detects Major Depressive Disorder",
+    "source": "Neural Networks",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
+    "discovery_modes": [
+      "created"
+    ],
+    "collection_sources": [
+      "crossref"
+    ],
+    "required_pdf_version": "publisher_version_of_record",
+    "latest_metadata_date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            21
+          ]
+        ],
+        "date-time": "2026-11-21T16:16:10Z",
+        "timestamp": 1795277770000
+      }
+    },
+    "date": "2026-11",
+    "published": "2026-11",
+    "published_online": null,
+    "year": 2026,
+    "date_precision": "month",
+    "publication_date_source": "crossref-published",
+    "date_verified": false,
+    "date_evidence": {
+      "published-online": null,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            21
+          ]
+        ],
+        "date-time": "2026-11-21T16:16:10Z",
+        "timestamp": 1795277770000
+      }
+    },
+    "publisher_page": "https://linkinghub.elsevier.com/retrieve/pii/S0893608026013900",
+    "authors": [
+      "Yushan Wu",
+      "Lu Zhang",
+      "Siyao Yan",
+      "Shu Zhang",
+      "JinLong Chao",
+      "Bin Hu",
+      "Gang Feng",
+      "Hong Peng"
+    ],
+    "month_eligible": true,
+    "queue_group": "new_research",
+    "pdf_status": "journal_preproof_not_vor",
+    "next_action": "本地已有预印稿，待出版社正式版后复取。",
+    "last_pdf_attempt_date": "2026-11-23",
+    "pdf_attempt_evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
+    "pdf_attempt_reason": "version_not_final",
+    "local_nonfinal_pdf_sha256": "c302da7bfe38e5fe60070afe803798bbc29daafff0158e4ec9446a732ca41eee",
+    "local_nonfinal_pdf_pages": 14
+  },
+  {
+    "source_seen_this_run": true,
+    "metadata_seen_this_update": true,
+    "new_since_previous_collection": false,
+    "pdf_attempted_this_update": false,
+    "organizer_requested_pdf": false,
+    "crossref_single_work_checked_this_run": false,
+    "new_crossref_volume_signal": false,
     "doi": "10.1016/j.neunet.2026.109937",
     "title": "Intent and Uncertainty-Aware Deep Reinforcement Learning Approach for Autonomous UAV Navigation in Shared Spaces",
     "source": "Neural Networks",
@@ -67733,8 +68253,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "required_pdf_version": "publisher_version_of_record",
     "latest_metadata_date_evidence": {
       "published-online": null,
@@ -67854,8 +68374,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -67976,8 +68496,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -68098,8 +68618,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {
@@ -68211,8 +68731,8 @@
     "organizer_requested_pdf": false,
     "crossref_single_work_checked_this_run": false,
     "new_crossref_volume_signal": false,
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "doi": "10.1016/j.neunet.2026.109942",
     "title": "Temporal Chunk Learning: A Feedforward Neural Network Model Coupled with Anti-Hebbian and Self-Supervised Learning",
     "source": "Neural Networks",
@@ -68338,8 +68858,8 @@
     "discovery_modes": [
       "created"
     ],
-    "last_seen": "2026-11-21",
-    "last_metadata_collection_date": "2026-11-21",
+    "last_seen": "2026-11-23",
+    "last_metadata_collection_date": "2026-11-23",
     "date_evidence": {
       "published-online": null,
       "published": {

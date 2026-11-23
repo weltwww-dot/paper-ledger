@@ -1,7 +1,7 @@
 {
-  "from_date": "2026-11-14",
+  "from_date": "2026-11-16",
   "requested_from_date": "2026-09-22",
-  "until_date": "2026-11-21",
+  "until_date": "2026-11-23",
   "retention_cutoff": "2026-08-01",
   "journal_count": 17,
   "scope": "Recent overlap by Crossref publication and registration plus OpenAlex and publisher checks",
@@ -108,22 +108,22 @@
     {
       "journal": "ACM Transactions on Privacy and Security",
       "crossref": {
-        "source_total": 1,
-        "raw_retrieved": 1,
+        "source_total": 2,
+        "raw_retrieved": 2,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 1,
-        "raw_retrieved": 1,
+        "source_total": 2,
+        "raw_retrieved": 2,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 0,
-        "raw_retrieved": 0,
+        "source_total": 2,
+        "raw_retrieved": 2,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -146,8 +146,8 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 5,
+        "raw_retrieved": 5,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -156,22 +156,22 @@
     {
       "journal": "International Journal of Information Security",
       "crossref": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 4,
+        "raw_retrieved": 4,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 4,
+        "raw_retrieved": 4,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 4,
+        "raw_retrieved": 4,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -290,8 +290,8 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 6,
-        "raw_retrieved": 6,
+        "source_total": 7,
+        "raw_retrieved": 7,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -307,15 +307,15 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 4,
-        "raw_retrieved": 4,
+        "source_total": 2,
+        "raw_retrieved": 2,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 1,
-        "raw_retrieved": 1,
+        "source_total": 0,
+        "raw_retrieved": 0,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -331,8 +331,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 8,
-        "raw_retrieved": 8,
+        "source_total": 4,
+        "raw_retrieved": 4,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -355,15 +355,15 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 30,
-        "raw_retrieved": 30,
+        "source_total": 22,
+        "raw_retrieved": 22,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 8,
-        "raw_retrieved": 8,
+        "source_total": 5,
+        "raw_retrieved": 5,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -386,8 +386,8 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 6,
+        "raw_retrieved": 6,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -434,8 +434,8 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 3,
+        "raw_retrieved": 3,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -466,93 +466,70 @@
       }
     }
   ],
-  "created_date_discovery_evidence": "skill-runs/update_2026-11-21/source_matrix.json",
+  "created_date_discovery_evidence": "skill-runs/update_2026-11-23/source_matrix.json",
   "created_date_discovery_source_complete": true,
   "created_date_discovery_is_publication_date": false,
-  "new_record_count": 20,
-  "new_doi_discovery_count": 38,
-  "new_month_unverified": 25,
+  "new_record_count": 10,
+  "new_doi_discovery_count": 4,
+  "new_month_unverified": 0,
   "new_nonresearch_exclusions": 0,
-  "uncollected_month_eligible_count": 1012,
+  "uncollected_month_eligible_count": 1016,
   "baseline_advanced": false,
   "baseline_date": "2026-09-22",
   "previous_audit_commit": "9c61d999964f35e6aab49169b20f40a9fd54beb1",
   "jmlr_new_publisher_entries": 0,
-  "jmlr_publisher_queue": "skill-runs/update_2026-11-21/jmlr_publisher_queue.json",
-  "crossref_union_doi_count": 107,
-  "openalex_recent_union_doi_count": 29,
+  "jmlr_publisher_queue": "skill-runs/update_2026-11-23/jmlr_publisher_queue.json",
+  "crossref_union_doi_count": 96,
+  "openalex_recent_union_doi_count": 38,
   "official_publisher_article_evidence": {
-    "10.1007/s10207-026-01348-5": {
-      "url": "https://link.springer.com/article/10.1007/s10207-026-01348-5",
+    "10.1007/s10207-026-01357-4": {
+      "url": "https://link.springer.com/article/10.1007/s10207-026-01357-4",
       "status": 200,
-      "sha256": "be4ba558e2e3b4d71c4e7e4e70cf04d001082255cce1613c723972d4cb66096e",
+      "sha256": "decb0d3b344841c3e858729b508e32ecf52ba18dad56c1fa147474ac890b527f",
       "retry_after": null,
-      "file": "s10207-026-01348-5.html",
-      "doi": "10.1007/s10207-026-01348-5",
-      "expected_doi": "10.1007/s10207-026-01348-5",
-      "title": "Quantifying the impact of stealthy attacks on IoT environments",
-      "online": "2026/11/19",
+      "file": "s10207-026-01357-4.html",
+      "doi": "10.1007/s10207-026-01357-4",
+      "expected_doi": "10.1007/s10207-026-01357-4",
+      "title": "A survey of crypto-agility for industrial IoT and cyber-physical systems: post-quantum migration and digital twins",
+      "online": "2026/11/21",
       "document_type": "Regular Contribution",
       "journal": "International Journal of Information Security",
       "authors": [
-        "Rauf, Usman",
-        "Martinez, Adalynn",
-        "Mohsen, Fadi"
+        "Hakim, Safayat Bin",
+        "Jo, Minho",
+        "Song, Houbing Herbert"
       ]
     },
-    "10.1007/s10994-026-07065-3": {
-      "url": "https://link.springer.com/article/10.1007/s10994-026-07065-3",
+    "10.1007/s10207-026-01360-9": {
+      "url": "https://link.springer.com/article/10.1007/s10207-026-01360-9",
       "status": 200,
-      "sha256": "48624d03a923a10eb06146a34e7b2409fbd23a5a734eca15dc0042b90e7ea469",
+      "sha256": "4d98614e0c7cb3475e608b06c5f66072c5df02311c6cdaab5e7bac393fe11b31",
       "retry_after": null,
-      "file": "s10994-026-07065-3.html",
-      "doi": "10.1007/s10994-026-07065-3",
-      "expected_doi": "10.1007/s10994-026-07065-3",
-      "title": "Expanding Data-Agnostic Pivotal Instances Selection Models with Proximity Trees and Ensemble Learning",
-      "online": "2026/11/19",
-      "document_type": "Article",
-      "journal": "Machine Learning",
+      "file": "s10207-026-01360-9.html",
+      "doi": "10.1007/s10207-026-01360-9",
+      "expected_doi": "10.1007/s10207-026-01360-9",
+      "title": "Profiling privacy preservation against gradient inversion attacks in tabular federated learning",
+      "online": "2026/11/21",
+      "document_type": "Regular Contribution",
+      "journal": "International Journal of Information Security",
       "authors": [
-        "Cascione, Alessio",
-        "Setzu, Mattia",
-        "Landi, Cristiano",
-        "Mancarella, Paolo Maria",
-        "Guidotti, Riccardo"
-      ]
-    },
-    "10.1038/s42256-026-01339-0": {
-      "url": "https://www.nature.com/articles/s42256-026-01339-0",
-      "status": 200,
-      "sha256": "6da71741fb59040a3fb4b22a7d25ca232c2ae57f19c9516ee1f91d34b4432b04",
-      "retry_after": null,
-      "file": "s42256-026-01339-0.html",
-      "doi": "10.1038/s42256-026-01339-0",
-      "expected_doi": "10.1038/s42256-026-01339-0",
-      "title": "Enabling lab autonomy with reward functions and executable workflows",
-      "online": "2026/11/20",
-      "document_type": "Perspective",
-      "journal": "Nature Machine Intelligence",
-      "authors": [
-        "Kalinin, Sergei V.",
-        "Slautin, Boris N.",
-        "Liu, Yu",
-        "Foadian, Elham",
-        "Duscher, Gerd",
-        "Ahmadi, Mahshid",
-        "Bazhirov, Timur"
+        "Nilsson, Ivo Österberg",
+        "Engvall, Maximilian Birr",
+        "Valadi, Viktor",
+        "Lazebnik, Teddy"
       ]
     }
   },
-  "preproof_recheck_complete": 22,
-  "preproof_recheck_inventory": 22,
-  "preproof_volume_signals": 4,
+  "preproof_recheck_complete": 26,
+  "preproof_recheck_inventory": 26,
+  "preproof_volume_signals": 2,
   "latest_organization": {
-    "as_of": "2026-11-21",
-    "formal_fulltexts": 12,
+    "as_of": "2026-11-23",
+    "formal_fulltexts": 6,
     "public_pdfs": 1,
-    "local_only_fulltexts": 11,
-    "remaining_preproofs": 26,
-    "early_access": 8,
-    "pending_tasks": "skill-runs/organize_2026-11-21/PDF_AGENT_TASKS.md"
+    "local_only_fulltexts": 5,
+    "remaining_preproofs": 25,
+    "early_access": 13,
+    "pending_tasks": "skill-runs/organize_2026-11-23/PDF_AGENT_TASKS.md"
   }
 }
