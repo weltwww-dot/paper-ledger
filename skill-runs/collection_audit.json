@@ -1,14 +1,14 @@
 {
-  "from_date": "2026-11-16",
+  "from_date": "2026-11-19",
   "requested_from_date": "2026-09-22",
-  "until_date": "2026-11-23",
+  "until_date": "2026-11-26",
   "retention_cutoff": "2026-08-01",
   "journal_count": 17,
   "scope": "Recent overlap by Crossref publication and registration plus OpenAlex and publisher checks",
   "collection_complete": false,
-  "coverage_limit": "Recent overlap; baseline unchanged and earlier history evidence preserved.",
-  "current_overlap_source_comparison_complete": true,
-  "current_overlap_unresolved_source_errors": 0,
+  "coverage_limit": "Recent overlap; Crossref 34/34 complete, OpenAlex 0/17 due to HTTP 429 Insufficient daily IP budget; baseline unchanged.",
+  "current_overlap_source_comparison_complete": false,
+  "current_overlap_unresolved_source_errors": 17,
   "openalex_attempted_journals": 17,
   "openalex_skipped_journals": 0,
   "historical_coverage_gaps": [],
@@ -55,7 +55,93 @@
     }
   ],
   "historical_gaps_retried": false,
-  "errors": [],
+  "errors": [
+    {
+      "journal": "IEEE Transactions on Information Forensics and Security",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "IEEE Transactions on Dependable and Secure Computing",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "ACM Transactions on Privacy and Security",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Computers & Security",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "International Journal of Information Security",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Journal of Computer Security",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "IEEE Security & Privacy",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Journal of Cybersecurity",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Journal of Machine Learning Research",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Artificial Intelligence",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Machine Learning",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Neural Networks",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "IEEE Transactions on Knowledge and Data Engineering",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "Nature Machine Intelligence",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    },
+    {
+      "journal": "IEEE Transactions on Artificial Intelligence",
+      "source": "openalex",
+      "error": "HTTP 429: OpenAlex Insufficient daily IP budget"
+    }
+  ],
   "journals": [
     {
       "journal": "IEEE Transactions on Information Forensics and Security",
@@ -67,8 +153,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 0,
-        "raw_retrieved": 0,
+        "source_total": 24,
+        "raw_retrieved": 24,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -76,8 +162,8 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -91,8 +177,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 17,
-        "raw_retrieved": 17,
+        "source_total": 32,
+        "raw_retrieved": 32,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -100,8 +186,8 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -122,10 +208,10 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 2,
-        "raw_retrieved": 2,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -139,17 +225,17 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 11,
-        "raw_retrieved": 11,
+        "source_total": 7,
+        "raw_retrieved": 7,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 5,
-        "raw_retrieved": 5,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -170,34 +256,34 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 4,
-        "raw_retrieved": 4,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
     {
       "journal": "Journal of Computer Security",
       "crossref": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 1,
+        "raw_retrieved": 1,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 1,
+        "raw_retrieved": 1,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 2,
-        "raw_retrieved": 2,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -220,8 +306,8 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -244,8 +330,8 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -268,8 +354,8 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -283,17 +369,17 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 11,
-        "raw_retrieved": 11,
+        "source_total": 25,
+        "raw_retrieved": 25,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 7,
-        "raw_retrieved": 7,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -316,32 +402,32 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
     {
       "journal": "Machine Learning",
       "crossref": {
-        "source_total": 4,
-        "raw_retrieved": 4,
+        "source_total": 3,
+        "raw_retrieved": 3,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 4,
-        "raw_retrieved": 4,
+        "source_total": 3,
+        "raw_retrieved": 3,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 4,
-        "raw_retrieved": 4,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -362,10 +448,10 @@
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 5,
-        "raw_retrieved": 5,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -379,17 +465,17 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 7,
-        "raw_retrieved": 7,
+        "source_total": 11,
+        "raw_retrieved": 11,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 6,
-        "raw_retrieved": 6,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -403,8 +489,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 5,
-        "raw_retrieved": 5,
+        "source_total": 4,
+        "raw_retrieved": 4,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -412,32 +498,32 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
     {
       "journal": "Nature Machine Intelligence",
       "crossref": {
-        "source_total": 3,
-        "raw_retrieved": 3,
+        "source_total": 1,
+        "raw_retrieved": 1,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 3,
-        "raw_retrieved": 3,
+        "source_total": 1,
+        "raw_retrieved": 1,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "openalex": {
-        "source_total": 3,
-        "raw_retrieved": 3,
-        "complete": true,
-        "error": null,
+        "source_total": 0,
+        "raw_retrieved": 0,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     },
@@ -460,76 +546,10 @@
       "openalex": {
         "source_total": 0,
         "raw_retrieved": 0,
-        "complete": true,
-        "error": null,
+        "complete": false,
+        "error": "HTTP 429: OpenAlex Insufficient daily IP budget",
         "network_calls": 1
       }
     }
-  ],
-  "created_date_discovery_evidence": "skill-runs/update_2026-11-23/source_matrix.json",
-  "created_date_discovery_source_complete": true,
-  "created_date_discovery_is_publication_date": false,
-  "new_record_count": 10,
-  "new_doi_discovery_count": 4,
-  "new_month_unverified": 0,
-  "new_nonresearch_exclusions": 0,
-  "uncollected_month_eligible_count": 1016,
-  "baseline_advanced": false,
-  "baseline_date": "2026-09-22",
-  "previous_audit_commit": "9c61d999964f35e6aab49169b20f40a9fd54beb1",
-  "jmlr_new_publisher_entries": 0,
-  "jmlr_publisher_queue": "skill-runs/update_2026-11-23/jmlr_publisher_queue.json",
-  "crossref_union_doi_count": 96,
-  "openalex_recent_union_doi_count": 38,
-  "official_publisher_article_evidence": {
-    "10.1007/s10207-026-01357-4": {
-      "url": "https://link.springer.com/article/10.1007/s10207-026-01357-4",
-      "status": 200,
-      "sha256": "decb0d3b344841c3e858729b508e32ecf52ba18dad56c1fa147474ac890b527f",
-      "retry_after": null,
-      "file": "s10207-026-01357-4.html",
-      "doi": "10.1007/s10207-026-01357-4",
-      "expected_doi": "10.1007/s10207-026-01357-4",
-      "title": "A survey of crypto-agility for industrial IoT and cyber-physical systems: post-quantum migration and digital twins",
-      "online": "2026/11/21",
-      "document_type": "Regular Contribution",
-      "journal": "International Journal of Information Security",
-      "authors": [
-        "Hakim, Safayat Bin",
-        "Jo, Minho",
-        "Song, Houbing Herbert"
-      ]
-    },
-    "10.1007/s10207-026-01360-9": {
-      "url": "https://link.springer.com/article/10.1007/s10207-026-01360-9",
-      "status": 200,
-      "sha256": "4d98614e0c7cb3475e608b06c5f66072c5df02311c6cdaab5e7bac393fe11b31",
-      "retry_after": null,
-      "file": "s10207-026-01360-9.html",
-      "doi": "10.1007/s10207-026-01360-9",
-      "expected_doi": "10.1007/s10207-026-01360-9",
-      "title": "Profiling privacy preservation against gradient inversion attacks in tabular federated learning",
-      "online": "2026/11/21",
-      "document_type": "Regular Contribution",
-      "journal": "International Journal of Information Security",
-      "authors": [
-        "Nilsson, Ivo Österberg",
-        "Engvall, Maximilian Birr",
-        "Valadi, Viktor",
-        "Lazebnik, Teddy"
-      ]
-    }
-  },
-  "preproof_recheck_complete": 26,
-  "preproof_recheck_inventory": 26,
-  "preproof_volume_signals": 2,
-  "latest_organization": {
-    "as_of": "2026-11-23",
-    "formal_fulltexts": 6,
-    "public_pdfs": 1,
-    "local_only_fulltexts": 5,
-    "remaining_preproofs": 25,
-    "early_access": 13,
-    "pending_tasks": "skill-runs/organize_2026-11-23/PDF_AGENT_TASKS.md"
-  }
+  ]
 }

@@ -3593,5 +3593,96 @@
     "note": "网站提供防御侧全文总结与 DOI。含攻击复现相关技术内容的原件保留在本地。",
     "evidence": "skill-runs/gap_2026-11-23/PDF交付报告.md",
     "source_pdf_sha256": "cce9debeeae3fffcdd8b78c75438327f86f0fb80641317a2241385dcfce2f79f"
+  },
+  "10.1016/j.cose.2026.105249": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "e895a3cdf57620e4a2937086d0c4175eef013bc29373006b57d75bd96880cecf"
+  },
+  "10.1016/j.neunet.2026.109913": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "877d8c4943da26c8efbd39f0af8ed49f769f082e79909e93ed3e7a60f1e37ef7"
+  },
+  "10.1016/j.neunet.2026.109926": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "7f5a1f7695be8e921a82edd23f0caeb985290ebf8245f7579b59da455a3e56fb"
+  },
+  "10.1016/j.neunet.2026.109931": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "65e20bdb33a04b9ff2336e2bd19a85f26ea08ca951ed27d9a33c9b90324d1a27"
+  },
+  "10.1016/j.neunet.2026.109932": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "b5c745e76b9aa7518e6d2c8a8be9e74958ca3eaa9c4996af5b2702fb00e683e9"
+  },
+  "10.1016/j.neunet.2026.109933": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供风险与防御评估总结及 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "2d3fc5df43c2ea9dbde5a7738cea78510fc27db3a9ef7e0338e1d3dbea3251da"
+  },
+  "10.1016/j.neunet.2026.109934": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "6d8670c278b9a79f3bd5660ff07d819b3867432ea096ea1e88f9981d2c9e48b3"
+  },
+  "10.1016/j.neunet.2026.109935": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "ac6533a4b8f33e0acda34d5d575f6fe3ba52d6a9dea6557bbb8eb5b3b9c8817c"
+  },
+  "10.1016/j.neunet.2026.109937": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "9f6aa701cbf233a59634585eb43a82c4e3dbd023fbdb180f2ec530881cfabc16"
+  },
+  "10.1016/j.neunet.2026.109938": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "666afd69d12fa537193e19b3bbd1e6da1d82ba6266aafe2b641e203d1ad7b3f0"
+  },
+  "10.1016/j.neunet.2026.109939": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "a7ed3845817b701af7191f675949ee3e1844e4fc5f9436f87374771132cee6cc"
+  },
+  "10.1016/j.neunet.2026.109940": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "64f99a0279c1b22220aa19cde23a837d7bb06d80cbe5965c124f514bbd988bf4"
+  },
+  "10.1016/j.neunet.2026.109943": {
+    "date": "2026-11-26",
+    "reason": "not-oa",
+    "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
+    "evidence": "skill-runs/gap_2026-11-26/PDF交付报告.md",
+    "source_pdf_sha256": "b27a15f7817b27bbd25f0d679d6c16378a11a7b560317eb9f4bdf43a3c88f6d2"
   }
 }
