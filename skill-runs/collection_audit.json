@@ -1,7 +1,7 @@
 {
   "from_date": "2026-11-19",
   "requested_from_date": "2026-09-22",
-  "until_date": "2026-11-26",
+  "until_date": "2026-11-27",
   "retention_cutoff": "2026-08-01",
   "journal_count": 17,
   "scope": "Recent overlap by Crossref publication and registration plus OpenAlex and publisher checks",
@@ -153,8 +153,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 24,
-        "raw_retrieved": 24,
+        "source_total": 33,
+        "raw_retrieved": 33,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -177,8 +177,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 32,
-        "raw_retrieved": 32,
+        "source_total": 39,
+        "raw_retrieved": 39,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -225,8 +225,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 7,
-        "raw_retrieved": 7,
+        "source_total": 8,
+        "raw_retrieved": 8,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -369,8 +369,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 25,
-        "raw_retrieved": 25,
+        "source_total": 28,
+        "raw_retrieved": 28,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -393,8 +393,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 2,
-        "raw_retrieved": 2,
+        "source_total": 3,
+        "raw_retrieved": 3,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -441,8 +441,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 22,
-        "raw_retrieved": 22,
+        "source_total": 30,
+        "raw_retrieved": 30,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -465,8 +465,8 @@
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 11,
-        "raw_retrieved": 11,
+        "source_total": 15,
+        "raw_retrieved": 15,
         "complete": true,
         "error": null,
         "network_calls": 1
@@ -506,15 +506,15 @@
     {
       "journal": "Nature Machine Intelligence",
       "crossref": {
-        "source_total": 1,
-        "raw_retrieved": 1,
+        "source_total": 3,
+        "raw_retrieved": 3,
         "complete": true,
         "error": null,
         "network_calls": 1
       },
       "crossref_created": {
-        "source_total": 1,
-        "raw_retrieved": 1,
+        "source_total": 3,
+        "raw_retrieved": 3,
         "complete": true,
         "error": null,
         "network_calls": 1
