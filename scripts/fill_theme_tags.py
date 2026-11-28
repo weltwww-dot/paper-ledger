@@ -15,6 +15,9 @@ from collections import Counter
 from pathlib import Path
 
 
+from agriculture_scope import is_agriculture_direction
+
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "papers.js"
 THEME_FILE = ROOT / "data" / "theme-tags.json"
@@ -70,6 +73,9 @@ def load_papers(path: Path = DATA_FILE) -> list[dict]:
 
 def classify(paper: dict) -> list[str]:
     """Return 1–3 topic labels using title/summary evidence and paper direction."""
+    if is_agriculture_direction(paper.get("direction")):
+        return []
+
     text = " ".join(str(paper.get(field) or "") for field in ("title", "summary")).lower()
     tags: list[str] = []
     for tag, pattern in TAG_RULES:
@@ -111,6 +117,8 @@ def main() -> None:
         if not doi or themes.get(doi):
             continue
         tags = classify(paper)
+        if not tags:
+            continue
         themes[doi] = tags
         added[doi] = tags
 

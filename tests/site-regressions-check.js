@@ -46,7 +46,17 @@ const seed = dates.map(([id, published]) => ({
   journal: "Regression Journal",
   year: "2026",
   published,
-  direction: "人工智能",
+  direction: {
+    "older-iso": "信息安全",
+    august: "农业计算与人工智能",
+    boundary: "智慧农业",
+  }[id] || "人工智能",
+  tags: {
+    "same-iso": ["深度学习"],
+    "older-iso": ["隐私保护"],
+    august: ["产量预测", "深度学习"],
+    boundary: ["作物类型识别", "产量预测"],
+  }[id] || [],
   summary: "用于验证论文台账前端回归的测试摘要。",
   question: "用于验证展开、收起与排序交互是否保持稳定。",
   method: id === "same-iso" ? longToken : "通过受控测试数据验证关键交互。",
@@ -58,6 +68,7 @@ const seed = dates.map(([id, published]) => ({
 
 let server;
 let html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
+html = html.replace(/<script src="data\/agriculture-hotspots\.js(?:\?v=[^"]*)?" defer><\/script>/, "");
 html = html.replace(/<script src="data\/papers\.js(?:\?v=[^"]*)?" defer><\/script>/, `<script>
   const NativeDate = Date;
   window.Date = class extends NativeDate {
@@ -65,6 +76,10 @@ html = html.replace(/<script src="data\/papers\.js(?:\?v=[^"]*)?" defer><\/scrip
     static now() { return NativeDate.parse('2026-10-01T04:00:00Z'); }
   };
   window.PAPERLEDGER_SEED = ${JSON.stringify(seed)};
+  window.AgricultureHotspots = {
+    "农机路径规划": ["10.1000/august"],
+    "AI 智能施药": ["10.1000/boundary"],
+  };
 </script>`);
 html = html.replace("</body>", `<output id="site-regressions-test"></output>
   <script>
@@ -115,13 +130,63 @@ html = html.replace("</body>", `<output id="site-regressions-test"></output>
         if (!floatingVisible || !smoothRequested || !stayedExpandedDuringScroll || !collapsed) {
           failures.push('收起交互:' + JSON.stringify({ floatingVisible, smoothRequested, stayedExpandedDuringScroll, collapsed, scrollRequest, latestTop: latest && latest.getBoundingClientRect().top }));
         }
+        const directionButton = (selector, direction) =>
+          [...document.querySelectorAll(selector + ' .chip')].find(button => button.textContent.startsWith(direction + ' '));
+        const latestIds = () => [...document.querySelectorAll('#latest-list .paper')].map(card => card.dataset.id).join(',');
+        const list = document.querySelector('#latest-list');
+        for (const [direction, ids, theme] of [
+          ['人工智能', 'month-current,same-iso,same-zh,month-july', '深度学习'],
+          ['信息安全', 'older-iso', '隐私保护'],
+          ['智慧农业', 'august,boundary', '农机路径规划'],
+        ]) {
+          const filter = directionButton('#filter-chips', direction);
+          const scope = directionButton('#pulse-scope-chips', direction);
+          if (!filter || !scope) {
+            failures.push('研究方向:缺少共享筛选入口 · ' + direction);
+            continue;
+          }
+          filter.click();
+          if (document.querySelector('#filter-row').nextElementSibling !== list || latestIds() !== ids) {
+            failures.push('研究方向:收录布局或列表不一致 · ' + direction);
+          }
+          directionButton('#pulse-scope-chips', direction).click();
+          const topic = [...document.querySelectorAll('#pulse-hot-list .pulse-hot')].find(button => button.dataset.tag === theme);
+          if (!topic) failures.push('研究方向:缺少共享热点 · ' + direction);
+        }
+        const hot = [...document.querySelectorAll('#pulse-hot-list .pulse-hot')];
+        const planning = hot.find(button => button.dataset.tag === '农机路径规划');
+        const spraying = hot.find(button => button.dataset.tag === 'AI 智能施药');
+        if (hot.length !== 2 || !planning || !spraying || !planning.textContent.includes('1 篇') ||
+            !spraying.textContent.includes('1 篇')) {
+          failures.push('农业热点:未按计算方向计数');
+        } else {
+          planning.click();
+          if (latestIds() !== 'august' || !list.querySelector('.tag--theme')?.textContent.includes('产量预测')) {
+            failures.push('农业主题:计算热点筛选或原应用标签有误');
+          }
+          [...document.querySelectorAll('#pulse-hot-list .pulse-hot')].find(button => button.dataset.tag === 'AI 智能施药').click();
+          if (latestIds() !== 'boundary') failures.push('农业主题:AI 智能施药筛选有误');
+          directionButton('#filter-chips', '信息安全').click();
+          directionButton('#pulse-scope-chips', '全部').click();
+          [...document.querySelectorAll('#pulse-hot-list .pulse-hot')].find(button => button.dataset.tag === '农机路径规划').click();
+          if (latestIds() !== 'august') failures.push('全部热点:主题筛选沿用了上一个研究方向');
+        }
         document.querySelector('#import-text').value = ${JSON.stringify('## 基本信息\n- **标题**: Month import regression\n- **发表**: 2026-10\n- **期刊/会议**: Regression Journal\n- **DOI**: 10.1000/month-import\n## 一句话概括\n月份精度导入测试。')};
         document.querySelector('#import-parse').click();
         if (document.querySelector('#import-published').value !== '2026-10') failures.push('月份导入:解析后丢失年月');
+        document.querySelector('#import-direction').value = '农业计算与人工智能';
+        document.querySelector('#import-tags').value = '深度学习';
+        document.querySelector('#import-confirm').click();
+        if (document.querySelector('#import-confirm').disabled || !document.querySelector('#import-help').classList.contains('field__helper--error')) {
+          failures.push('农业录入:缺少主主题时仍可录入');
+        }
+        document.querySelector('#import-tags').value = '倒伏风险预测；深度学习';
         document.querySelector('#import-confirm').click();
         window.setTimeout(() => {
           const imported = [...document.querySelectorAll('#latest-list .paper')].some(card => card.textContent.includes('Month import regression') && card.textContent.includes('2026-10'));
           if (!imported) failures.push('月份导入:未成功收录');
+          const agricultureCount = [...document.querySelectorAll('#filter-chips .chip')].some(btn => btn.textContent === '智慧农业 3');
+          if (!agricultureCount) failures.push('智慧农业:旧名称导入后未归入新方向');
           document.documentElement.dataset.siteRegressionsTest = failures.length ? 'fail' : 'pass';
           document.querySelector('#site-regressions-test').textContent = failures.join('|');
         }, 400);
@@ -146,7 +211,7 @@ try {
     console.error(`FAIL: state=${state}; ${detail}; browserStatus=${run.status}`);
     process.exitCode = 1;
   } else {
-    console.log("PASS: 一次浏览器会话通过布局、收起、PDF 导航与发表时间顺序回归。 ");
+    console.log("PASS: 一次浏览器会话通过布局、收起、PDF 导航、发表时间顺序及农业主题筛选和录入回归。");
   }
 } finally {
   if (server) server.kill();

@@ -8,6 +8,7 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
+const { normalizeDirection } = require("../shared/paper-parser.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const RUNS = path.join(ROOT, "skill-runs");
@@ -44,7 +45,9 @@ function slugFor(doi) {
   return crypto.createHash("sha1").update(doi).digest("hex").slice(0, 12);
 }
 
-function directionFor(journal) {
+function directionFor(record) {
+  if (record.direction) return normalizeDirection(record.direction);
+  const journal = record.source;
   if (/security|privacy|cyber|dependable|secure/i.test(journal)) return "信息安全";
   if (/pattern analysis|neural networks|machine learning|artificial intelligence|nature machine/i.test(journal)) return "人工智能";
   if (/knowledge and data engineering/i.test(journal)) return "数据工程";
@@ -67,7 +70,7 @@ function selectSentences(parts, pattern, fallback) {
 function draftSections(record, abstract) {
   if (!abstract) {
     const title = `《${record.title}》`;
-    const direction = directionFor(record.source);
+    const direction = directionFor(record);
     return {
       summary: `该研究围绕${title}所描述的任务展开，所属方向为${direction}。`,
       question: `从题目可判断，论文关注${title}对应的${direction}问题，研究重点由标题所述任务界定。`,
@@ -106,7 +109,7 @@ function markdownFor(record, oa, content) {
 - **期刊 / 会议**: ${record.source} ${year}
 - **发表**: ${record.date || "待补全"}
 - **内容状态**: ${state} · ${note}
-- **研究方向**: ${directionFor(record.source)}
+- **研究方向**: ${directionFor(record)}
 - **DOI**: ${record.doi}
 - **arXiv**: ${arxiv || "无"}
 - **PDF**: 待探测

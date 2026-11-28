@@ -125,7 +125,7 @@
       arxiv,
       pdf,
       link: arxiv ? "https://arxiv.org/abs/" + arxiv : doi ? "https://doi.org/" + doi : "",
-      direction: pickLine(basic, "研究方向"),
+      direction: normalizeDirection(pickLine(basic, "研究方向")),
       summary: s["一句话概括"] || "",
       question: s["问题与动机"] || "",
       method: s["方法"] || "",
@@ -133,6 +133,11 @@
       contribution: s["贡献与局限"] || "",
       sample: false,
     };
+  }
+
+  function normalizeDirection(value) {
+    const direction = String(value || "").trim();
+    return direction === "农业计算与人工智能" ? "智慧农业" : direction;
   }
 
   function parseAll(mds) {
@@ -161,6 +166,7 @@
     sectionize,
     pickLine,
     splitVenue,
+    normalizeDirection,
     parseSummary,
     parseAll,
     entryId,

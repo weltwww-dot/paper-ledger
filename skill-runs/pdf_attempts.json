@@ -3719,5 +3719,589 @@
     "note": "已阅读正式全文。原件留本地，网站提供 DOI。",
     "evidence": "skill-runs/gap_2026-11-27/PDF交付报告.md",
     "source_pdf_sha256": "e60f8c3c0357fb2f67ee0209f30d69aa54c2c3ea494e5b0435ffd0dfce76400c"
+  },
+  "10.1016/j.neunet.2026.109879": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=27a6557b6c1f61913ea620301a2869dea41c5c2d4240bdcef1e98fc50d98ea25。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "27a6557b6c1f61913ea620301a2869dea41c5c2d4240bdcef1e98fc50d98ea25",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.neunet.2026.109953": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=aaeaef9af1e6eabef40465506017403bb0e0e7c1319ec1690609f5081985a2f2。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "aaeaef9af1e6eabef40465506017403bb0e0e7c1319ec1690609f5081985a2f2",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.neunet.2026.109954": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=bcd47614fc51deca1516dbb57add2ea7f07f320323eea97561af7ca774a19ac0。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "bcd47614fc51deca1516dbb57add2ea7f07f320323eea97561af7ca774a19ac0",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s00122-026-05436-x": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=37f49f18e9bfff16231190660dc2a71684d388fbfcdeb5d316348644e080d3ed。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "37f49f18e9bfff16231190660dc2a71684d388fbfcdeb5d316348644e080d3ed",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1038/s42256-026-01329-2": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC-ND 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=ad627149eb6fe8500e863f03bf2b4252672951a6fbca75bec03371333ef438e3。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "ad627149eb6fe8500e863f03bf2b4252672951a6fbca75bec03371333ef438e3",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s00122-026-05354-y": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=92505508ad37369fa3f120c00c9f01d75ab9fd3d0454aa73df87e577be65aefd。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "92505508ad37369fa3f120c00c9f01d75ab9fd3d0454aa73df87e577be65aefd",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s00122-026-05397-1": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=08eb4baa63edea90d2426e16481eee085cf805a253abd951c91f7d07d958ea5d。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "08eb4baa63edea90d2426e16481eee085cf805a253abd951c91f7d07d958ea5d",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10426-6": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=f7982071989c968fbc98b959ec4ad6a865fbe82d2fa5b1140d2b55e9c6f1417e。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "f7982071989c968fbc98b959ec4ad6a865fbe82d2fa5b1140d2b55e9c6f1417e",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10429-3": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=a721fb0d9bef92b481367a0f369153e0fcc2209b706af5cfb34f2184431a0593。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a721fb0d9bef92b481367a0f369153e0fcc2209b706af5cfb34f2184431a0593",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10439-1": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=f9c69ec0930bd46397293316790b0a5419a2a4c05e792c901aaff8ac6411e3fa。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "f9c69ec0930bd46397293316790b0a5419a2a4c05e792c901aaff8ac6411e3fa",
+    "license": "CC BY-NC 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10440-8": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=0db30c75317366c367a5c78343733148a7b5af6d0ff20fcd2fca86a271b71e67。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "0db30c75317366c367a5c78343733148a7b5af6d0ff20fcd2fca86a271b71e67",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10442-6": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=e9e50296c176a40a9a046d75604daf6cb8176a3f6e0d112e50dc6e50646330e8。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "e9e50296c176a40a9a046d75604daf6cb8176a3f6e0d112e50dc6e50646330e8",
+    "license": "CC BY-NC 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10443-5": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=34f9ad247d5634f50ceb323843163fe5a159d52f5daf7455bad738fae393c1a8。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "34f9ad247d5634f50ceb323843163fe5a159d52f5daf7455bad738fae393c1a8",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10444-4": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=417e68954bb1e868d0d484ef58fb9ce16c59325b77862c4e20c7fd3b4e1827e1。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "417e68954bb1e868d0d484ef58fb9ce16c59325b77862c4e20c7fd3b4e1827e1",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10446-2": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=6060aeb8f8271824e780fbfcb6f35ad89e1bca83d6e255cc3798c1520a56899a。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "6060aeb8f8271824e780fbfcb6f35ad89e1bca83d6e255cc3798c1520a56899a",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10449-z": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=1d9b218be3e48cf3f9a2a2ff8291983f620b0b217bbffc7b95ce09ce338418fc。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "1d9b218be3e48cf3f9a2a2ff8291983f620b0b217bbffc7b95ce09ce338418fc",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10452-4": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=3e1e80e8a8b4b27041b2d88275199d33b667161c1469aaadef4ea0cc107f137d。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "3e1e80e8a8b4b27041b2d88275199d33b667161c1469aaadef4ea0cc107f137d",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10453-3": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=25b302020d29dc777b5703675c11774b04d49e45b486b2d763f6e00de04d9590。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "25b302020d29dc777b5703675c11774b04d49e45b486b2d763f6e00de04d9590",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10456-0": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=55a5f2b25f25018de7a233e4502a8cf5f53f59b1bca6ac9f6c5264be170c7ff8。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "55a5f2b25f25018de7a233e4502a8cf5f53f59b1bca6ac9f6c5264be170c7ff8",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10457-z": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=983bd3d0a04d0049c2ccdf55956e45f8f76aa002a7d3aa80e7f58816fe10a9ec。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "983bd3d0a04d0049c2ccdf55956e45f8f76aa002a7d3aa80e7f58816fe10a9ec",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10458-y": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=42a8e3c47fb969b1f19bc1bd580a67ec81dd2b083864b20ca4a56f26f6e4186c。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "42a8e3c47fb969b1f19bc1bd580a67ec81dd2b083864b20ca4a56f26f6e4186c",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10461-3": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=d872a1af785d183117bbe5a981870d31a4e83642a740bf8a59fe7472c5bc450a。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "d872a1af785d183117bbe5a981870d31a4e83642a740bf8a59fe7472c5bc450a",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10462-2": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=bd81bc56e587c33086dfd08cd1007cafdc9949fe173a2fa2dfdd1c32017411ae。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "bd81bc56e587c33086dfd08cd1007cafdc9949fe173a2fa2dfdd1c32017411ae",
+    "license": "CC BY-NC 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10465-z": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=26fd79238f73b2ee3d17627d1c454ae1a5c67a636c3c31c61cbcfad402a242c7。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "26fd79238f73b2ee3d17627d1c454ae1a5c67a636c3c31c61cbcfad402a242c7",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10466-y": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC-ND 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=773d0da622aa51150e072317e6e18a9a1c7927c837e3b7c8cfd394da288c68e6。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "773d0da622aa51150e072317e6e18a9a1c7927c837e3b7c8cfd394da288c68e6",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10467-x": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=163c4d1dbb50451a7f40c6b99564ee1f56ceeada1ac62ecbe56f8ace9461e883。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "163c4d1dbb50451a7f40c6b99564ee1f56ceeada1ac62ecbe56f8ace9461e883",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10468-w": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=658a1c3a0ddbc6c194d38b72be6038509a9afa3d0d0156156900369a9e717e14。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "658a1c3a0ddbc6c194d38b72be6038509a9afa3d0d0156156900369a9e717e14",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10471-1": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=77238caccf7004a43b53b7e5fdd87453ffde81d37bed2925b0394c18030e4768。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "77238caccf7004a43b53b7e5fdd87453ffde81d37bed2925b0394c18030e4768",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10473-z": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=77f1b25a167174b1b72ea89400703e7c483e18e768c3a3d040fd341d263ec1e8。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "77f1b25a167174b1b72ea89400703e7c483e18e768c3a3d040fd341d263ec1e8",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10475-x": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=a0265eb7b892c93efd3cb03b4798e5dfcdf9924bf51f96b7f91bf7e7262a12cc。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a0265eb7b892c93efd3cb03b4798e5dfcdf9924bf51f96b7f91bf7e7262a12cc",
+    "license": "CC BY-NC 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10477-9": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=32f4f19bde132b857ca8dddbe75ddbb0c183fb16928639e2e98c99d8e9b52adc。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "32f4f19bde132b857ca8dddbe75ddbb0c183fb16928639e2e98c99d8e9b52adc",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10478-8": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=668e3615abd6985e0056ed791f8235f86a1fece6b5c8fcfb4eda9244ca5115ed。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "668e3615abd6985e0056ed791f8235f86a1fece6b5c8fcfb4eda9244ca5115ed",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1007/s11119-026-10484-w": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=78412a81da37c4fcface168da6afdfc5901b1c05f3407a94459ff7160b9a4da0。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "78412a81da37c4fcface168da6afdfc5901b1c05f3407a94459ff7160b9a4da0",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agwat.2026.110973": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC-ND 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=14aff77fe93e3a85329622a3d6b27dcca9a08314db2b15beda196394af90faf3。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "14aff77fe93e3a85329622a3d6b27dcca9a08314db2b15beda196394af90faf3",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.biosystemseng.2026.104647": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=25767f8b0a8af5bc08fd594718af93840ee088a5b61eb2fe7aae002d8e3a47db。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "25767f8b0a8af5bc08fd594718af93840ee088a5b61eb2fe7aae002d8e3a47db",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112649": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=a9709847d1d7923b78b638daabffd856e59af4fd62ddbe90528626d5989b56de。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a9709847d1d7923b78b638daabffd856e59af4fd62ddbe90528626d5989b56de",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112654": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=0557d9d4f0b3701350fb5ae1689b86bd754e9db487dc65155859e435f099540b。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "0557d9d4f0b3701350fb5ae1689b86bd754e9db487dc65155859e435f099540b",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112659": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=9f230f5558ebd4146c94189ae6cf5829db1ba1faedfd24aaedb9a288c26c22ff。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "9f230f5558ebd4146c94189ae6cf5829db1ba1faedfd24aaedb9a288c26c22ff",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112672": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=40fed56096ade75ebad0e0fbd855c1eb1f2cf21b81e45d367fc1a9d576ce0828。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "40fed56096ade75ebad0e0fbd855c1eb1f2cf21b81e45d367fc1a9d576ce0828",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112689": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=0f201cf80f048862659e5d8f3ffd1898ae7890755d1b74ce2ea1f40d69acbb70。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "0f201cf80f048862659e5d8f3ffd1898ae7890755d1b74ce2ea1f40d69acbb70",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112693": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=f510e4e2efd6a28bb533bed4cbe60a20deede386e077e69f677b0481295d0885。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "f510e4e2efd6a28bb533bed4cbe60a20deede386e077e69f677b0481295d0885",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112704": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=6c28ff26495ad2b77c87f1c33934bcab7bde3918c0a66e9661bcf7879b611420。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "6c28ff26495ad2b77c87f1c33934bcab7bde3918c0a66e9661bcf7879b611420",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112725": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=27663b04c9e036dbc8ab7efd58fb603f08333142e20d154689267fef00a5004f。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "27663b04c9e036dbc8ab7efd58fb603f08333142e20d154689267fef00a5004f",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112731": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=34ed002452215320b332a1f9b614ecc8862b0a288c28be7fbbfc14c4ec07b0b0。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "34ed002452215320b332a1f9b614ecc8862b0a288c28be7fbbfc14c4ec07b0b0",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112735": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=7daa2afc952387c1713dbceb896afc7e573e94cdefbba000b37e032d0d7a5a3e。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "7daa2afc952387c1713dbceb896afc7e573e94cdefbba000b37e032d0d7a5a3e",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112736": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=b415347424929b484ff04c2143018616c09e188c43a8a2bc543f4b4117d0af21。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "b415347424929b484ff04c2143018616c09e188c43a8a2bc543f4b4117d0af21",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.eja.2026.128391": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=b25866b669e49a0e7f9d392805157898bde89db8b8e42cf968d91ec6840c4d07。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "b25866b669e49a0e7f9d392805157898bde89db8b8e42cf968d91ec6840c4d07",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.eja.2026.128425": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=e7d7883fee6d5ab4c34f128e0cc526f3eecc82562a6ef1ee35084c407c559ae5。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "e7d7883fee6d5ab4c34f128e0cc526f3eecc82562a6ef1ee35084c407c559ae5",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.fcr.2026.110809": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=24cbc0987045a13147132b204f8ad19490d03d8ced213a0235b924abb3d21dd8。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "24cbc0987045a13147132b204f8ad19490d03d8ced213a0235b924abb3d21dd8",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agrformet.2026.111595": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=5f41d1f8cd2b847d56509bdcd0aefc5fd22676e48a5b33f9cc8f140ea8cab129。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "5f41d1f8cd2b847d56509bdcd0aefc5fd22676e48a5b33f9cc8f140ea8cab129",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agsy.2026.105069": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=a07e9631b8eca758ecf33dbe07413cc1e7f7a706c36de2af8015b086daf29ebe。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a07e9631b8eca758ecf33dbe07413cc1e7f7a706c36de2af8015b086daf29ebe",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112652": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=5b85e8e77b4d5fe440eda808b8447e133a86bfc468ee3504ea9d96a419e076ce。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "5b85e8e77b4d5fe440eda808b8447e133a86bfc468ee3504ea9d96a419e076ce",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112697": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=10f10a7d5a52aa311d985fdd374c3d539a534c51a74d348933d0a760aceba8aa。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "10f10a7d5a52aa311d985fdd374c3d539a534c51a74d348933d0a760aceba8aa",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112706": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=d6cd92ba36ac97cdf546cfa9ca4cd6e72f0128eeb84b270d35872f7251d0dc04。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "d6cd92ba36ac97cdf546cfa9ca4cd6e72f0128eeb84b270d35872f7251d0dc04",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112727": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=7eb7a4d2264d7313d20fcf60aad57fd23aa4e34e0f93cd7d1ed109fa6c1583ab。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "7eb7a4d2264d7313d20fcf60aad57fd23aa4e34e0f93cd7d1ed109fa6c1583ab",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.biosystemseng.2026.104651": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=ce151ec5873e5761ce58dd62c7f803bd5cd2e81222f8f04d198e6d9a4ecb0116。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "ce151ec5873e5761ce58dd62c7f803bd5cd2e81222f8f04d198e6d9a4ecb0116",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112733": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=652ef563ddf4b22e7830a28dced60b67be7792ab50e8b3a76d448ddb74fce7d5。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "652ef563ddf4b22e7830a28dced60b67be7792ab50e8b3a76d448ddb74fce7d5",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112737": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC-ND 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=067b0ac5d21a9ace94c30e83c575de69ec9329b79ed233714385488e767a5bda。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "067b0ac5d21a9ace94c30e83c575de69ec9329b79ed233714385488e767a5bda",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agrformet.2026.111609": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=b7e3b39c0d99dfafa3d988c06674ca8a453e3184c5c7e86ab8a250aab05360bc。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "b7e3b39c0d99dfafa3d988c06674ca8a453e3184c5c7e86ab8a250aab05360bc",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agsy.2026.105051": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=16098fce5d629f34a6ccfe0d927d16377ec29801913e216ae3d38ff14bf45321。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "16098fce5d629f34a6ccfe0d927d16377ec29801913e216ae3d38ff14bf45321",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agwat.2026.110957": {
+    "reason": "not-oa",
+    "note": "出版社正式版全文已获取并核验（CC BY-NC 4.0 含非商业/禁演绎限制，仅留本地原件不公开分发），SHA-256=69830b48530f4f23ccc6ae27049fbe623e30aa60c3474981431457069310d39a。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "69830b48530f4f23ccc6ae27049fbe623e30aa60c3474981431457069310d39a",
+    "license": "CC BY-NC 4.0",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.biosystemseng.2026.104613": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=a47c7710530c3b364ca9cc307175fe175bfc06fada49f384b4cfcd8099670bc3。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a47c7710530c3b364ca9cc307175fe175bfc06fada49f384b4cfcd8099670bc3",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.biosystemseng.2026.104645": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=e90ac649730e06500b53d88d9d7333b17764ef172c277d2a0f6c77fe0bbd8600。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "e90ac649730e06500b53d88d9d7333b17764ef172c277d2a0f6c77fe0bbd8600",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112538": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=a756fd938706864564d1be4e6f19d708c2a2de2153afc68992a5af1b15e304ba。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a756fd938706864564d1be4e6f19d708c2a2de2153afc68992a5af1b15e304ba",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112546": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=dada4878fafe524114d4ca2486f0f1225779dd7e0a7735e0bc89f27507a412d1。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "dada4878fafe524114d4ca2486f0f1225779dd7e0a7735e0bc89f27507a412d1",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112547": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=c78d44720391c5b3e190a099fe2da20b1f849063a60e6d37c8340db576f04531。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "c78d44720391c5b3e190a099fe2da20b1f849063a60e6d37c8340db576f04531",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112582": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=ef17887cf1b4e90b43970c3340e180b9a192e2e989bc04fa59c4bf228cce7bcf。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "ef17887cf1b4e90b43970c3340e180b9a192e2e989bc04fa59c4bf228cce7bcf",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112592": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=8a9d9556178732ca33ea0333c156b47818dfb0472a5b6d7550a12356a3c4d7f6。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "8a9d9556178732ca33ea0333c156b47818dfb0472a5b6d7550a12356a3c4d7f6",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112681": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=cc77f8e8da6856f4674a1acd562e7134b33a8439302aadb0c68f898d2a081ccf。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "cc77f8e8da6856f4674a1acd562e7134b33a8439302aadb0c68f898d2a081ccf",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112695": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=492a38accbda8e9d35c61bcd6fd8d4e4f3bad459c719ffd43cc29b7e445115b9。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "492a38accbda8e9d35c61bcd6fd8d4e4f3bad459c719ffd43cc29b7e445115b9",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112699": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=0e3d2e40206a3c402a05c6c0c489f5f23fcbea3e2d6d29c0949b2c33e84527c6。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "0e3d2e40206a3c402a05c6c0c489f5f23fcbea3e2d6d29c0949b2c33e84527c6",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112701": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=392e08076e870261dc441aa09a66225f4711c05ba9e1615e7b4a3fbb59fed38a。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "392e08076e870261dc441aa09a66225f4711c05ba9e1615e7b4a3fbb59fed38a",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.compag.2026.112734": {
+    "reason": "not-oa",
+    "note": "非开放获取（non-OA），已通过机构授权获取出版社正式版全文留存本地并完成六段式总结，SHA-256=a8480bfd22d71dcce105da905384085821aa29de25c9f888ab92c296d928478b。",
+    "date": "2026-11-28",
+    "source_pdf_sha256": "a8480bfd22d71dcce105da905384085821aa29de25c9f888ab92c296d928478b",
+    "license": "non-OA",
+    "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
   }
 }

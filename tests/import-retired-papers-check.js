@@ -4,8 +4,9 @@ const fs = require('node:fs'), path = require('node:path'), os = require('node:o
 const {spawnSync} = require('node:child_process');
 const root = fs.mkdtempSync(path.join(os.tmpdir(),'ledger-retired-import-'));
 try {
-  for(const dir of ['scripts','data','summaries','skill-runs'])fs.mkdirSync(path.join(root,dir));
+  for(const dir of ['scripts','data','summaries','skill-runs','shared'])fs.mkdirSync(path.join(root,dir));
   fs.copyFileSync(path.join(__dirname,'../scripts/import_incremental.js'),path.join(root,'scripts/import_incremental.js'));
+  fs.copyFileSync(path.join(__dirname,'../shared/paper-parser.js'),path.join(root,'shared/paper-parser.js'));
   fs.writeFileSync(path.join(root,'data/papers.js'),'window.PAPERLEDGER_SEED = [];');
   fs.writeFileSync(path.join(root,'data/retired-papers.json'),JSON.stringify({retired:[{doi:'10.1000/old'}]}));
   for(const name of ['oa_inc.json','content_inc.json'])fs.writeFileSync(path.join(root,'skill-runs',name),'[]');

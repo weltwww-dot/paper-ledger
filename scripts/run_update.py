@@ -38,6 +38,8 @@ BATCH_INPUTS = (
     ROOT / "data" / "journals.json",
     ROOT / "scripts" / "fetch_incremental.py",
     ROOT / "scripts" / "journal_collection.py",
+    ROOT / "scripts" / "agriculture_scope.py",
+    RUNS / "agriculture-decisions.json",
     ROOT / "scripts" / "fetch_content.py",
     ROOT / "scripts" / "smart_pdf.py",
     ROOT / "scripts" / "download_incremental_pdfs.py",

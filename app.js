@@ -29,7 +29,14 @@
   let pulseHotAll = false;
   let showAll = false;
   const PULSE_HOT_LIMIT = 10;
-  const PRIMARY_DIRECTIONS = ["人工智能", "信息安全"];
+  const AGRICULTURE_DIRECTION = "智慧农业";
+  const PRIMARY_DIRECTIONS = ["人工智能", "信息安全", AGRICULTURE_DIRECTION];
+  const agricultureMainTopics = new Set(Object.values(window.AgricultureTopics || {}).flat());
+  const agricultureHotspots = window.AgricultureHotspots || {};
+  const agricultureHotspotByDoi = new Map(Object.entries(agricultureHotspots)
+    .flatMap(([topic, dois]) => dois.map((doi) => [doi, topic])));
+  const pulseHotHint = document.querySelector("#pulse-hot-hint");
+  const defaultPulseHotHint = pulseHotHint?.textContent;
   const SECURITY_DIRECTION_SIGNALS = /安全|隐私|密码|区块链|信息隐藏|数字水印|安全通信|secure|security|privacy|cyber|cryptography/i;
 
   /* ── helpers ────────────────────────────────────────────────────── */
@@ -38,8 +45,8 @@
    * 展示与统计时归并，既不遗漏旧论文，也把细分信息留给 tags 的热点/趋势。
    */
   function primaryDirection(paper) {
-    const direction = String(paper.direction || "").trim();
-    if (direction === "人工智能" || direction === "信息安全") return direction;
+    const direction = Parser.normalizeDirection(paper.direction);
+    if (PRIMARY_DIRECTIONS.includes(direction)) return direction;
     const evidence = `${direction} ${paper.journal || ""}`;
     return SECURITY_DIRECTION_SIGNALS.test(evidence) ? "信息安全" : "人工智能";
   }
@@ -47,6 +54,19 @@
   function papersInDirection(list, direction) {
     if (!direction || direction === "全部") return list;
     return list.filter((paper) => primaryDirection(paper) === direction);
+  }
+
+  function agricultureHotspot(paper) {
+    const doi = String(paper.doi || "").trim().toLowerCase();
+    return agricultureHotspotByDoi.get(doi)
+      || (paper.tags || []).slice(1).find((topic) => Object.hasOwn(agricultureHotspots, topic));
+  }
+
+  function matchesTheme(paper, topic) {
+    if (Object.hasOwn(agricultureHotspots, topic) && primaryDirection(paper) === AGRICULTURE_DIRECTION) {
+      return agricultureHotspot(paper) === topic;
+    }
+    return (paper.tags || []).includes(topic);
   }
 
   function primaryDirectionCounts(list, since) {
@@ -66,7 +86,7 @@
   function visiblePapers() {
     let out = papers;
     if (directionFilter) out = papersInDirection(out, directionFilter);
-    if (tagFilter) out = out.filter((p) => (p.tags || []).includes(tagFilter));
+    if (tagFilter) out = out.filter((p) => matchesTheme(p, tagFilter));
     return ThemeStats.sortByPublished(out);
   }
 
@@ -139,7 +159,7 @@
     count.textContent = filtered.length ? `共 ${filtered.length} 篇` : "";
   }
 
-  /* 收录区只显示两类一级方向；细分主题在热点与趋势中呈现。 */
+  /* 收录区按一级方向、主题依次筛选。 */
   function renderFilterChips() {
     const box = document.querySelector("#filter-chips");
     if (!box) return;
@@ -318,8 +338,18 @@
     const count = document.querySelector("#pulse-count");
     const since = statsSince();
     const scopePapers = ThemeStats.filterScope(papersInDirection(papers, pulseScope), { since });
-    const hot = ThemeStats.hotTags(scopePapers);
-    const trend = ThemeStats.trend(scopePapers);
+    const statisticalPapers = scopePapers.map((paper) => {
+      if (primaryDirection(paper) !== AGRICULTURE_DIRECTION) return paper;
+      const topic = agricultureHotspot(paper);
+      return { ...paper, tags: topic ? [topic] : [] };
+    });
+    const hot = ThemeStats.hotTags(statisticalPapers);
+    const trend = ThemeStats.trend(statisticalPapers);
+    if (pulseHotHint) {
+      pulseHotHint.textContent = pulseScope === AGRICULTURE_DIRECTION
+        ? "当月及前3个月的计算研究热点。已归类论文每篇计入一个主要计算主题。点主题可筛台账。"
+        : defaultPulseHotHint;
+    }
     if (count) {
       count.textContent = scopePapers.length
         ? `当月及前3个月 · ${scopePapers.length} 篇 · ${hot.length} 个主题`
@@ -471,10 +501,10 @@
     renderAll();
   }
 
-  /* 从热点/趋势点选主题；统计范围非「全部」时同时限定该一级方向。 */
+  /* 热点和趋势链接使用当前统计范围。 */
   function selectFromPulse(tag) {
     tagFilter = tag;
-    if (pulseScope !== "全部") directionFilter = pulseScope;
+    directionFilter = pulseScope === "全部" ? null : pulseScope;
     showAll = false;
     renderAll();
     document.querySelector("#latest").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -487,8 +517,8 @@
     const index = papers.findIndex((p) => p.id === id);
     const removed = index >= 0 ? papers[index] : null;
     papers = store.remove(id);
-    if (directionFilter && !papers.some((p) => p.direction === directionFilter)) directionFilter = null;
-    if (tagFilter && !papers.some((p) => (p.tags || []).includes(tagFilter))) tagFilter = null;
+    if (directionFilter && !papers.some((p) => primaryDirection(p) === directionFilter)) directionFilter = null;
+    if (tagFilter && !papers.some((p) => matchesTheme(p, tagFilter))) tagFilter = null;
     renderAll();
     if (removed) showUndoToast(removed, index);
   }
@@ -501,8 +531,8 @@
     const undoBtn = toast.querySelector(".toast__undo");
     undoBtn.onclick = () => {
       papers = store.restore(entry, index);
-      if (directionFilter && !papers.some((p) => p.direction === directionFilter)) directionFilter = null;
-      if (tagFilter && !papers.some((p) => (p.tags || []).includes(tagFilter))) tagFilter = null;
+      if (directionFilter && !papers.some((p) => primaryDirection(p) === directionFilter)) directionFilter = null;
+      if (tagFilter && !papers.some((p) => matchesTheme(p, tagFilter))) tagFilter = null;
       renderAll();
       hideUndoToast();
     };
@@ -535,7 +565,17 @@
   const form = document.querySelector("#paper-form");
   const submitBtn = document.querySelector("#f-submit");
 
+  function validAgricultureTags(tags) {
+    return agricultureMainTopics.has(tags[0]) && tags.length <= 3 && new Set(tags).size === tags.length;
+  }
+
+  const agricultureTagsError = "农业方向的第一项须为已列出的细分主题，随后最多添加两个不同的辅助标签。";
   const rules = {
+    "f-tags": {
+      validate: (value) => Parser.normalizeDirection(fieldState("f-direction").input.value) !== AGRICULTURE_DIRECTION ||
+        validAgricultureTags(ThemeStats.splitTags(value)),
+      error: agricultureTagsError,
+    },
     "f-published": {
       validate: (v) => PublicationWindow.classify(v) === 'recent',
       error: '仅可录入当月及前3个月的论文，可填写 YYYY-MM 或 YYYY-MM-DD。',
@@ -624,6 +664,10 @@
     return allOk;
   }
 
+  fieldState("f-direction").input.addEventListener("input", () => {
+    if (touched.has("f-tags")) validateField("f-tags");
+  });
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!validateAll()) {
@@ -646,7 +690,7 @@
         arxiv: fieldState("f-arxiv").input.value.trim(),
         pdf: fieldState("f-pdf").input.value.trim(),
         link: "",
-        direction: fieldState("f-direction").input.value.trim(),
+        direction: Parser.normalizeDirection(fieldState("f-direction").input.value),
         published: fieldState("f-published").input.value.trim(),
         tags: ThemeStats.splitTags(fieldState("f-tags").input.value),
         summary: fieldState("f-summary").input.value.trim(),
@@ -678,6 +722,7 @@
   /* ── import: parse six-part summary (paper-summarize-fetch output) ─ */
   const importText = document.querySelector("#import-text");
   const importHelp = document.querySelector("#import-help");
+  importHelp.dataset.default = importHelp.textContent;
   const importPreview = document.querySelector("#import-preview");
   const importFields = document.querySelector("#import-fields");
   const importDirection = document.querySelector("#import-direction");
@@ -744,7 +789,7 @@
 
   importConfirmBtn.addEventListener("click", () => {
     if (!parsedEntry) return;
-    parsedEntry.direction = importDirection.value.trim();
+    parsedEntry.direction = Parser.normalizeDirection(importDirection.value);
     parsedEntry.tags = ThemeStats.splitTags(importTags.value);
     if (importPublished) parsedEntry.published = importPublished.value.trim() || "";
     if (PublicationWindow.classify(parsedEntry.published) !== 'recent') {
@@ -752,6 +797,14 @@
       importHelp.classList.add('field__helper--error');
       return;
     }
+    if (parsedEntry.direction === AGRICULTURE_DIRECTION && !validAgricultureTags(parsedEntry.tags)) {
+      importHelp.textContent = agricultureTagsError;
+      importHelp.classList.add("field__helper--error");
+      importTags.focus();
+      return;
+    }
+    importHelp.textContent = importHelp.dataset.default || importHelp.textContent;
+    importHelp.classList.remove("field__helper--error");
     importConfirmBtn.dataset.state = "loading";
     importConfirmBtn.disabled = true;
     window.setTimeout(() => {

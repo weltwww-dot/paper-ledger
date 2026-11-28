@@ -3,9 +3,11 @@
 
 import argparse
 import json
+import re
 from datetime import date, timedelta
 from pathlib import Path
 
+from dedup import normalize_doi
 from journal_collection import collect_journals, load_catalog
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,6 +20,22 @@ def effective_start_date(last_date: str, lookback_days: int, today: date | None 
     baseline = date.fromisoformat(last_date)
     today = today or date.today()
     return min(baseline, today - timedelta(days=lookback_days)).isoformat()
+
+
+def load_agriculture_decisions(path: Path) -> dict[str, bool]:
+    """An optional local DOI review registry. True means the scope was confirmed."""
+    if not path.exists():
+        return {}
+    payload = json.loads(path.read_text(encoding="utf-8-sig"))
+    if not isinstance(payload, dict):
+        raise ValueError(f"农业复核清单须为 DOI 到布尔值的对象: {path}")
+    decisions = {}
+    for value, accepted in payload.items():
+        doi = normalize_doi(value.lower())
+        if not re.fullmatch(r"10\.\d{4,9}/\S+", doi) or type(accepted) is not bool or doi in decisions:
+            raise ValueError(f"农业复核清单存在无效或重复 DOI: {value}")
+        decisions[doi] = accepted
+    return decisions
 
 
 def write_json_atomically(path: Path, payload: object) -> None:
@@ -33,6 +51,8 @@ def main():
     parser.add_argument("--out", required=True, help="输出新增 records JSON")
     parser.add_argument("--audit", required=True, help="输出逐刊来源对账 JSON")
     parser.add_argument("--catalog", default=str(ROOT / "data" / "journals.json"))
+    parser.add_argument("--agriculture-decisions", type=Path, default=ROOT / "skill-runs" / "agriculture-decisions.json",
+                        help="本地人工范围复核 DOI 清单（true 收录、false 排除农业方向）")
     parser.add_argument("--existing-dois", default="", help="逗号分隔的已收录 DOI（兼容小清单）")
     parser.add_argument("--existing-dois-file", default="", help="JSON 数组文件：已收录 DOI（避免命令行超长）")
     parser.add_argument("--existing-titles", default="", help="逗号分隔的已收录标题（兼容小清单）")
@@ -57,6 +77,7 @@ def main():
         effective_start,
         existing_dois=existing_dois,
         existing_titles=existing_titles,
+        agriculture_decisions=load_agriculture_decisions(args.agriculture_decisions),
     )
     audit["requested_from_date"] = args.last_date
     audit["lookback_days"] = args.lookback_days
@@ -65,6 +86,7 @@ def main():
         oa, crossref = journal["openalex"]["count"], journal["crossref"]["count"]
         difference = len(journal["crossref_only_dois"]) + len(journal["openalex_only_dois"])
         print(f"{journal['journal']:<58} OA {oa:>3} | Crossref {crossref:>3} | diff {difference:>3}")
+    print(f"农业范围待复核: {len(audit['agriculture_review'])} 篇，清单见逐刊审计文件")
     failed_sources = [
         f"{journal['journal']} ({source})"
         for journal in audit["journals"]

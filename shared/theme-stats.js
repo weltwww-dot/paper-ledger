@@ -87,7 +87,7 @@
     return [...list].sort((a, b) => comparePublicationKeys(publicationKey(a.published), publicationKey(b.published)));
   }
 
-  /* 各研究方向的篇数（全部 / 信息安全 / 人工智能），用于统计范围 chips */
+  /* 各研究方向的篇数，用于统计范围 chips */
   function scopeCounts(papers, directions, since) {
     const out = new Map();
     out.set("全部", filterScope(papers, { since }).length);
