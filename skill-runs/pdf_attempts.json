@@ -3479,9 +3479,18 @@
   },
   "10.1007/s10994-026-07065-3": {
     "reason": "no-file",
-    "note": "两轮 browser_watch 均为 no_window，未落盘。",
-    "date": "2026-11-21",
-    "evidence": "skill-runs/gap_2026-11-21/PDF交付报告.md"
+    "note": "正式版和在线首发已核。原件留本地，台账使用 DOI 提供出版社原文入口。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "fa68536cf291c5bfb719261eeef957783768ab9bdbee351fbfe4245f6f08300f",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/gap_2026-11-29/delivery_all.json",
+    "official_article_url": "https://link.springer.com/article/10.1007/s10994-026-07065-3",
+    "previous_attempt": {
+      "reason": "no-file",
+      "note": "两轮 browser_watch 均为 no_window，未落盘。",
+      "date": "2026-11-21",
+      "evidence": "skill-runs/gap_2026-11-21/PDF交付报告.md"
+    }
   },
   "10.1177/0926227x261509540": {
     "reason": "blocked",
@@ -4839,5 +4848,23 @@
     "source_pdf_sha256": "6e5dd3a5bc77f5808f79dff3966dd8ec6b5800a16f66a2416c7c1b9cbe4f3098",
     "license": "CC BY 4.0",
     "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1007/s10207-026-01355-6": {
+    "reason": "no-file",
+    "note": "正式版和在线首发已核。原件留本地，台账使用 DOI 提供出版社原文入口。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "f08ec39151f38349452471e39d76ca6a45c9578b42e5735e0af7dfdf565889e5",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/gap_2026-11-29/delivery_all.json",
+    "official_article_url": "https://link.springer.com/article/10.1007/s10207-026-01355-6"
+  },
+  "10.1007/s10994-026-07203-x": {
+    "reason": "not-oa",
+    "note": "正式版和在线首发已核。原件留本地，台账使用 DOI 提供出版社原文入口。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "a7314f384d5b1f6b4e19ea4d495c5585c45201fcbf99b14d11673ad21f39943e",
+    "license": "出版社独家许可",
+    "evidence": "skill-runs/gap_2026-11-29/delivery_all.json",
+    "official_article_url": "https://link.springer.com/article/10.1007/s10994-026-07203-x"
   }
 }

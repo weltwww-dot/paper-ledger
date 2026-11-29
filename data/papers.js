@@ -1,6 +1,81 @@
 /* 自动生成: node scripts/sync-papers.js · 请勿手改 */
 window.PAPERLEDGER_SEED = [
   {
+    "title": "AI cyber range: advancing education and training in adversarial and robust AI",
+    "authors": "Christoforos Ntantogian、Christian Leka",
+    "journal": "International Journal of Information Security",
+    "year": "2026",
+    "published": "2026-11-16",
+    "contentState": "complete",
+    "contentNote": "已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取",
+    "doi": "10.1007/s10207-026-01355-6",
+    "arxiv": "",
+    "pdf": "",
+    "link": "https://doi.org/10.1007/s10207-026-01355-6",
+    "direction": "信息安全",
+    "summary": "论文提出用于 AI 安全教育的浏览器训练靶场，并结合学员问卷、运行性能和多准则评分评估原型。",
+    "question": "以预测精度为主的课程较少让学员直接观察模型遇到风险时的行为，也难以在统一环境里比较防护效果。作者希望给实践教学提供可重复使用的环境与评估方式。",
+    "method": "原型把任务管理、隔离的学员工作空间、实验跟踪和课程反馈放进同一平台。作者定义可用性、可扩展性和资源开销等评价维度，并结合计算负载和学习者体验评估系统。",
+    "experiments": "两组分别有 22 名和 29 名参与者。两组对自评知识收获的均分为 8.14 和 8.31，采用 10 分制。任务说明和易用性仍有改进空间，十人并发试验也观察到部分任务耗时明显增加。",
+    "contribution": "文章给出 AI 安全实践课的原型架构和多维评价范例。参与者的正面反馈主要反映自评体验，教学对实际技能的提升仍需客观测验和对照研究验证。\n---\nDOI: 10.1007/s10207-026-01355-6",
+    "sample": false,
+    "id": "r-1xzis4j",
+    "tags": [
+      "网络安全教育",
+      "对抗与鲁棒性"
+    ]
+  },
+  {
+    "title": "Joint Privacy and Ownership Protection for Federated Medical Imaging Models",
+    "authors": "Salah Euschi、Med Sayah Moad、Akram Boukhamla 等",
+    "journal": "Machine Learning",
+    "year": "2026",
+    "published": "2026-11-17",
+    "contentState": "complete",
+    "contentNote": "已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取",
+    "doi": "10.1007/s10994-026-07203-x",
+    "arxiv": "",
+    "pdf": "",
+    "link": "https://doi.org/10.1007/s10994-026-07203-x",
+    "direction": "人工智能",
+    "summary": "FedTrust-δ 在联邦脑部 MRI 分割中同时处理影像来源追溯、模型权属验证和训练隐私，并量化三者之间的取舍。",
+    "question": "医疗机构可以通过联邦学习联合训练而保留各自的原始影像。即便数据留在本地，训练更新仍可能泄露信息，模型共享后也可能需要证明权属。水印还要尽量保留影像与分割所需的信息。",
+    "method": "方案通过可逆自编码器在影像的潜在表示中加入机构专属水印，再将模型水印嵌入视觉 Transformer 权重的谱表示。训练时用差分隐私约束联邦更新。影像水印和模型水印分别承担数据追溯与模型验权。",
+    "experiments": "在 BraTS 2021 脑部 MRI 数据集上，完整方案的分割 Dice 为 86.1%，去掉差分隐私的消融项为 88.4%。论文还报告水印影像的 PSNR 达 46.2 dB，并发现极端压缩或较大范围裁剪会削弱部分水印检测。",
+    "contribution": "工作将数据水印、模型水印和训练隐私纳入同一评估框架，量化其对分割效果和检测性能的影响。实验限于脑肿瘤 MRI 分割，其他影像模态、任务和更大规模机构协作的效果仍需检验。\n---\nDOI: 10.1007/s10994-026-07203-x",
+    "sample": false,
+    "id": "r-d46z3n",
+    "tags": [
+      "联邦学习",
+      "隐私保护"
+    ]
+  },
+  {
+    "title": "Expanding Data-Agnostic Pivotal Instances Selection Models with Proximity Trees and Ensemble Learning",
+    "authors": "Alessio Cascione、Mattia Setzu、Cristiano Landi 等",
+    "journal": "Machine Learning",
+    "year": "2026",
+    "published": "2026-11-19",
+    "contentState": "complete",
+    "contentNote": "已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取",
+    "doi": "10.1007/s10994-026-07065-3",
+    "arxiv": "",
+    "pdf": "",
+    "link": "https://doi.org/10.1007/s10994-026-07065-3",
+    "direction": "人工智能",
+    "summary": "PivotTree 以训练数据中的代表样本作为树节点的参照，让预测可以沿着一连串相似度比较来解释。该树也可用来选出供其他模型使用的代表样本。",
+    "question": "普通决策树容易逐步解释，但面对图像和文本的嵌入向量时，按单个特征拆分的规则未必便于理解。用少量可展示的训练样本作为参照，可以让使用者看到哪些例子支撑了判断。",
+    "method": "作者设计了按单个参照样本的距离划分、按两个参照样本的相对接近程度划分，以及组合多个距离的斜向划分。表格、图像、文本和时序数据先各自映射为可比较的表示，再用相同的树结构处理。RandomPivotForest 进一步集成多棵树，以比较准确性和解释成本之间的取舍。",
+    "experiments": "论文在 45 个数据集上比较分类效果和所需参照样本数，覆盖四种数据模态。单棵树在多种设置中以较少的参照点达到与有竞争力的可解释模型相当的表现。集成方案能改善部分设置的预测效果，收益随数据类型和样本约束变化。",
+    "contribution": "同一模型兼顾直接分类和代表样本选择，并可展示预测路径上的具体样本。效果依赖数据表示及距离定义，高维数据的训练开销会上升。论文将解释对实际使用者是否有帮助留给后续研究。\n---\nDOI: 10.1007/s10994-026-07065-3",
+    "sample": false,
+    "id": "r-k5z0io",
+    "tags": [
+      "可解释AI",
+      "机器学习方法"
+    ]
+  },
+  {
     "title": "Robotics for Crop Pollination: Recent Advances and Future Direction",
     "authors": "Ranjan Sapkota、Matthew D. Whiting、Dawood Ahmed 等",
     "journal": "Journal of Field Robotics",
