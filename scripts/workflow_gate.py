@@ -103,6 +103,8 @@ def valid_pdf_path(value: str) -> tuple[bool, str]:
         target.relative_to(papers_root)
     except ValueError:
         return False, "PDF 路径越出 papers/"
+    if target.is_relative_to((papers_root / "instsci").resolve()):
+        return False, "本地原件路径不能写入公开 PDF 链接"
     if not target.is_file():
         return False, f"PDF 文件不存在：{relative}"
     try:

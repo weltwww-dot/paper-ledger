@@ -101,6 +101,12 @@ python scripts/route_check.py --require-direct
 
 Wiley 的排版 Early View 可作为正式版。先核官网版本状态与实际正文排版，首发按正式在线日期记录。带接受稿或未编辑标记的原件进入版本复取。 [Wiley 生产与校样说明](https://authors-sit.aws.wiley.com/help/production-and-proofing.html)
 
+## 本地全文绑定
+
+- 所有方向中已收录、经核验且完成全文总结的论文，都在本地台账提供 PDF 按钮。具备公开托管条件的 PDF 沿用公开链接。
+- 需要保留在本地的原件放在 Git 忽略的 `papers/instsci/`。在本地批次 JSON 记录 `doi`、`source_pdf`（或 `file`）和 `sha256`。清单可为数组，或把数组放在 `papers` 字段中。相应 `skill-runs/pdf_attempts.json` 条目用 `evidence` 指向该 JSON，并用 `source_pdf_sha256` 记录同一哈希。
+- 整理后执行 `node scripts/sync-papers.js`，确认本轮原件已生成对应按钮。用浏览器直接打开项目根目录 `index.html` 查看。同步生成的本地路径保存在 Git 忽略的 `skill-runs/local-ledger/pdf-bindings.js`，由文件协议打开的台账读取。
+
 ## 交付与计时
 
 - PDF 检查 `%PDF-`、`%%EOF`、解析页数和首页身份，核题名、作者、DOI 或官方 ID、正文完整性、版本、在线首发、许可、SHA-256 和原件路径。公开直链的响应头与文件头只用于探测。机构稿记录可见浏览器的访问证据。

@@ -4,7 +4,7 @@
    → 问题与动机 question → 方法 method → 实验与结果 experiments → 贡献与局限 contribution.
    Older three-field entries are migrated on load. Data lives in localStorage. */
 
-(() => {
+(async () => {
   "use strict";
 
   const LATEST_LIMIT = 4;
@@ -13,11 +13,25 @@
   const Parser = window.PaperParser;
   const ThemeStats = window.ThemeStats;
   const PublicationWindow = window.PublicationWindow;
+  let seed = Array.isArray(window.PAPERLEDGER_SEED) ? window.PAPERLEDGER_SEED : [];
+  const localPdfSource = document.currentScript?.dataset.localPdf;
+  if (location.protocol === "file:" && localPdfSource) {
+    await new Promise((done) => {
+      const script = document.createElement("script");
+      script.src = localPdfSource;
+      script.onload = script.onerror = done;
+      document.head.appendChild(script);
+    });
+    const localPdfs = window.PAPERLEDGER_LOCAL_PDFS || {};
+    seed = seed.map(paper => {
+      const doi = String(paper.doi || "").trim().toLowerCase();
+      return !paper.pdf && Object.hasOwn(localPdfs, doi)
+        ? { ...paper, pdf: localPdfs[doi] }
+        : paper;
+    });
+  }
   const store = window.LedgerStore.create({
-    seed:
-      typeof window !== "undefined" && Array.isArray(window.PAPERLEDGER_SEED)
-        ? window.PAPERLEDGER_SEED
-        : [],
+    seed,
     storageKey: "paperledger.v1",
     deletedKey: "paperledger.deleted.v1",
     storage: window.localStorage,

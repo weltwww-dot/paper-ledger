@@ -1,6 +1,8 @@
 import importlib.util
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "workflow_gate.py"
@@ -30,6 +32,17 @@ class WorkflowGateTests(unittest.TestCase):
         ok, detail = workflow_gate.valid_pdf_path("../outside.pdf")
         self.assertFalse(ok)
         self.assertIn("papers/", detail)
+
+    def test_rejects_local_only_pdf_in_public_ledger(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            pdf = root / "papers" / "instsci" / "private.pdf"
+            pdf.parent.mkdir(parents=True)
+            pdf.write_bytes(b"%PDF-1.7\n%%EOF\n")
+            with patch.object(workflow_gate, "ROOT", root):
+                ok, detail = workflow_gate.valid_pdf_path("papers/instsci/private.pdf")
+        self.assertFalse(ok)
+        self.assertIn("公开", detail)
 
     def test_allowed_reasons_are_explicit(self):
         self.assertIsNotNone(

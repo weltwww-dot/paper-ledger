@@ -10,6 +10,7 @@ const fs = require("fs");
 const path = require("path");
 const os = require("os");
 const { spawnSync } = require("child_process");
+const { refreshLocalPdfBindings } = require("./local-pdf-bindings.js");
 const Parser = require(path.join(__dirname, "..", "shared", "paper-parser.js"));
 const PublicationWindow = require(path.join(__dirname, "..", "shared", "publication-window.js"));
 
@@ -143,6 +144,7 @@ function main() {
     .map(({ _file, ...p }) => p);
   if (fillThemes) fillMissingThemes(ordered);
   attachTags(ordered, loadThemeMap());
+  const localPdfCount = refreshLocalPdfBindings(ROOT, ordered);
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const body = `/* 自动生成: node scripts/sync-papers.js · 请勿手改 */\nwindow.PAPERLEDGER_SEED = ${JSON.stringify(ordered, null, 2)};\n`;
@@ -158,6 +160,7 @@ function main() {
   fs.writeFileSync(indexFile, indexSrc, "utf8");
 
   console.log(`已同步 ${ordered.length} 篇 → data/papers.js`);
+  console.log(`已刷新 ${localPdfCount} 个本地全文链接 → skill-runs/local-ledger/pdf-bindings.js`);
   console.log(`版本号已更新 → index.html 引用 ${next}`);
   const added = ordered.filter(p => !existingByDoi.has(String(p.doi || '').trim().toLowerCase()));
   if (added.length) {

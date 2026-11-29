@@ -52,6 +52,16 @@ class WorkflowValidationTests(unittest.TestCase):
         scripts = [Path(call.args[0][1]).name for call in run.call_args_list]
         self.assertEqual(scripts, ["site-regressions-check.js"])
 
+    @patch("workflow_validation.subprocess.run")
+    def test_standard_checks_run_local_pdf_sync_regression(self, run):
+        run.return_value.returncode = 0
+        checks = {label: check for label, check, _message in _standard_checks(False)}
+
+        checks["本地全文同步回归"]()
+
+        command = run.call_args.args[0]
+        self.assertEqual(Path(command[1]).name, "sync-publication-window-check.js")
+
     def test_standard_checks_leave_pdf_coverage_to_workflow_gate(self):
         labels = [label for label, _check, _message in _standard_checks(False)]
 
