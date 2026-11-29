@@ -4759,5 +4759,85 @@
     "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
     "source_pdf_sha256": "c07f4950df00ad188eba5202ed23cd406b04e02f07eb77943c0dbe178cf9fb98",
     "license": "未确认公开转载许可"
+  },
+  "10.1038/s41477-026-02423-4": {
+    "reason": "not-oa",
+    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "9a185946eec222c1b18d9cc615360f6569582c7798af2e7b7f7f8c20dda27fbf",
+    "license": "未确认公开转载许可",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/ps.71355": {
+    "reason": "not-oa",
+    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "711f023fd69efc8cd3805b4468c8105b68cd2d60a106c1eecdce7a3759f5a00c",
+    "license": "未确认公开转载许可",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/ps.71384": {
+    "reason": "not-oa",
+    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "25317ab75bff27d8f908c8fd8a294e452b3bd9f7709214240e6452ec182efcf2",
+    "license": "未确认公开转载许可",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/ps.71493": {
+    "reason": "not-oa",
+    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "f612227091888f89b0861c964ac8b1019521a16e5945cc43cb30d43473141f6e",
+    "license": "未确认公开转载许可",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/rob.70343": {
+    "reason": "no-file",
+    "note": "已核 CC BY 4.0，交付原件含机构下载标记。网站提供 DOI，待取得无机构标记的官方公开副本后再绑定。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "b727db9b76e705acc91bdaaa9087a71c52e3b9e72995436191959e786c38582d",
+    "license": "CC BY 4.0",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/rob.70366": {
+    "reason": "not-oa",
+    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "5fbaaf95250e767cff1ad40b11ff6902ebc695ee58b329d4364b059dd7f13d1a",
+    "license": "未确认公开转载许可",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/rob.70383": {
+    "reason": "not-oa",
+    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "258d16ee2d24e778b7e8c01ee5200254a1a6e978c4dc7f9f99882d722798a1c6",
+    "license": "未确认公开转载许可",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/tpg2.70306": {
+    "reason": "no-file",
+    "note": "已核 CC BY-NC-ND 4.0，原件留存本地，网站提供 DOI。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "16902fae7d2a1c7962a88cb618e41887e127388f4c1f5aaae10bbe29b35e43fb",
+    "license": "CC BY-NC-ND 4.0",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/tpg2.70313": {
+    "reason": "no-file",
+    "note": "已核 CC BY 4.0，交付原件含机构下载标记。网站提供 DOI，待取得无机构标记的官方公开副本后再绑定。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "a76fab12ece3e319027dab43facb9ca2dfb8ff9e86fc566f49f96449e0f876a6",
+    "license": "CC BY 4.0",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+  },
+  "10.1002/tpg2.70350": {
+    "reason": "no-file",
+    "note": "已核 CC BY 4.0，交付原件含机构下载标记。网站提供 DOI，待取得无机构标记的官方公开副本后再绑定。",
+    "date": "2026-11-29",
+    "source_pdf_sha256": "6e5dd3a5bc77f5808f79dff3966dd8ec6b5800a16f66a2416c7c1b9cbe4f3098",
+    "license": "CC BY 4.0",
+    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
   }
 }

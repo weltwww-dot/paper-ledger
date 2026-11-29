@@ -50,33 +50,15 @@
 
 ## 更新与维护
 
-更新由 agent 按固定工作流执行（详见 [`更新工作流.md`](更新工作流.md)）：
+接手先读本地唯一交接 `SESSION_HANDOFF_2026-09-07.md`。长期维护按 [更新工作流](更新工作流.md) 执行，PDF 获取按 [平台和故障规则](PDF获取规则.md) 执行。
 
-```
-读交接 → 必做到期核查与清理 → 读基准 → OpenAlex + Crossref 双来源增量抓取与逐刊 DOI 对账 → OA 检查 → 多渠道抓摘要
-→ 登记六段式总结草稿 → **执行 agent 对照原文写中文六段式** → **按既有主题方案补齐标签** → **PDF 探测、下载、校验与跳过证据登记** → 同步进 data/papers.js
-→ 推进基准 → QA → publish 发布并验证
-```
+1. 核对并清理超出当月及前三个自然月窗口的记录。
+2. 更新 agent 用 OpenAlex 与 Crossref 逐刊采集并做 DOI 对账，生成获取派单。
+3. PDF 获取 agent 按 [无下载预检](PDF获取规则.md#无下载预检) 实点文章页的官方 PDF 入口，再按授权路线取原件，登记身份、版本、许可及未取得原件的证据。
+4. 整理 agent 核验交付，撰写中文六段式、登记主题、同步台账并做统一验收。
+5. 来源和验收均通过后推进基准。收到发布指令后，推送并核验 GitHub Pages 部署提交和线上指纹。
 
-日常更新只使用下面的完整入口；它不会省略翻译或 PDF 获取：
-
-运行前由 agent 完成 [更新工作流.md](更新工作流.md) §0.2 的到期核查、物理清理和留证；没有到期也记录0。现有一键脚本不能代替原始副本及派生全文清理。
-
-```bash
-python scripts/run_update.py update    # 抓取 → 导入 → 中文总结审校 → 主题 → PDF 获取 → 同步 → 六道闸门
-python scripts/run_update.py update --refresh  # 忽略同日批次成果，强制重跑网络阶段
-python scripts/run_update.py advance   # 内容与标签复核后推进基准；任一闸门不通过会拒绝执行
-python scripts/run_update.py publish   # 六道闸门 + PDF 文件校验 → 推送 + 当前提交 Pages 构建 + 线上指纹验证
-```
-
-排障或内容补全时仍可单独运行 `fetch`、`pdf`、`abstracts`、`instsci` 与 `verify`；其中
-`pdf` 现在会完整执行探测、下载、校验和跳过证据登记，不再只是探测。
-
-同一更新基准在同一天重复执行 `update` 时，会复用已经成功且仍可核验的双来源审计、
-OA/arXiv、摘要和 PDF 阶段成果，避免人工撰写中文总结期间反复请求相同来源。去重库存取
-`last_update.json`、当前 `data/papers.js` 与 `summaries/*.md` 的并集；等待 PDF 的中间批次也不会被再次报告为新增。
-基准、本地 DOI/标题库存、期刊目录、抓取/PDF 实现发生变化，审计失败、日期变化或 JSON 损坏时会自动失效；
-需要主动重新检查来源时使用 `update --refresh`。复用不跳过导入、主题同步和六道闸门。
+常用入口在 [分步命令](更新工作流.md#21-分步命令)。同一 agent 获得完整流程授权时可使用 `python scripts/run_update.py update`。
 
 ### 中文总结审校
 
@@ -88,7 +70,7 @@ OA/arXiv、摘要和 PDF 阶段成果，避免人工撰写中文总结期间反�
 
 每次 `fetch` 还会生成 `skill-runs/collection_audit.json`：逐刊列出 OpenAlex 与 Crossref 的结果数量、排除原因、来源错误以及仅单来源 DOI。默认会重查最近 7 天的发表记录，以覆盖元数据延迟；只要任一来源失败，命令会在写出审计后失败，`advance` 和 `publish` 也会拒绝继续。
 
-发布和推进前有六道不可绕过的质量门：`scripts/summary_gate.py --check` 要求每份总结具备六段式结构、且「一句话概括」是中文；`scripts/summary_quality_gate.py --check` 禁止无信息占位、流程性确认措辞、乱码和未解码实体；`scripts/theme_gate.py --check` 要求每篇都至少有一个主题；`scripts/pdf_gate.py --check` 要求每篇无本地 PDF 的论文都有可追溯的 `blocked`、`not-oa`、`no-file` 或 `non_research_document` 证据；`scripts/workflow_gate.py --check` 进一步核对 DOI、总结、状态、主题、PDF 链接和跳过证据的一致性；真实 Edge 回归同时检查展开卡片不会横向溢出，以及“查看全部”后滚动到列表中部仍有可见的悬浮收起按钮。网络错误不会自动标作跳过。
+推进和发布前走统一验收。窗口、六段式、中文文案、主题、台账及 PDF 证据和真实浏览器交互均有自动检查。已绑定 PDF 但内容仍为 partial 的允许数量为 0。
 
 ## 防“读不到摘要”速查
 

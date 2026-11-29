@@ -22,6 +22,7 @@ import argparse
 import json
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -40,7 +41,7 @@ def log(msg):
 
 
 def http_get(url, timeout=30, follow=True):
-    """GET 并跟随重定向；返回 (final_url, content_type, body_bytes 前 64KB)。"""
+    """GET 并跟随重定向。PDF 仅读文件头，其他响应最多读 64 KiB。"""
     req = urllib.request.Request(url, headers=UA)
     opener = urllib.request.build_opener()
     if not follow:
@@ -52,15 +53,10 @@ def http_get(url, timeout=30, follow=True):
     with opener.open(req, timeout=timeout) as r:
         final = r.geturl()
         ctype = r.headers.get("Content-Type", "")
-        body = r.read(65536)
-        return final, ctype, body
-
-
-def looks_pdf(url, ctype):
-    if "pdf" in ctype.lower():
-        return True
-    path = urllib.parse.urlparse(url).path.lower()
-    return path.endswith(".pdf") or "/pdf/" in path or "pdfft" in path
+        head = r.read(8)
+        if head.startswith(b"%PDF-"):
+            return final, ctype, head
+        return final, ctype, head + r.read(65536 - len(head))
 
 
 def looks_html(url, ctype, body):
@@ -170,41 +166,49 @@ def probe(rec, outdir=None, timeout=30):
         aid = arxiv.split("v")[0] if re.match(r"^\d{4}\.\d{4,5}v\d+$", arxiv) else arxiv
         return {"doi": doi, "status": "arxiv", "url": f"https://arxiv.org/pdf/{aid}"}
 
-    # 2) 已有直链（.pdf 结尾）
-    if best and looks_pdf(best, ""):
-        return {"doi": doi, "status": "direct", "url": best}
-
-    # 3) DOI / best 解析重定向，判断最终类型
+    # 2) 先探测已知链接，再按需解析 DOI。
     last_state = "no-link"
-    for url in ([best] if best else []) + ([f"https://doi.org/{doi}"] if doi and best != f"https://doi.org/{doi}" else []):
-        if not url:
+    checked = set()
+    for url in (best, f"https://doi.org/{doi}" if doi else ""):
+        if not url or url in checked:
             continue
+        checked.add(url)
         try:
             final, ctype, body = http_get(url, timeout=timeout)
         except urllib.error.HTTPError as e:
+            e.close()
+            if e.code == 429:
+                result = {"doi": doi, "status": "rate_limited", "url": ""}
+                retry_after = e.headers.get("Retry-After") if e.headers else None
+                if retry_after:
+                    result["retry_after"] = retry_after
+                return result
             last_state = "blocked" if e.code != 404 else "not-found"
             continue
         except Exception as e:
             last_state = f"error:{type(e).__name__}"
             continue
-        if looks_pdf(final, ctype):
+        if body.startswith(b"%PDF-"):
             return {"doi": doi, "status": "direct", "url": final}
+        checked.add(final)
         pdfft = linkinghub_pdfft(final)
         if pdfft:
             return {"doi": doi, "status": "article-pdf", "url": pdfft, "candidates": [pdfft]}
         if looks_html(final, ctype, body):
-            links = extract_pdf_links(body.decode("utf-8", "replace"), final)
+            links = [
+                link for link in extract_pdf_links(body.decode("utf-8", "replace"), final)
+                if link not in checked
+            ]
             if links:
                 return {"doi": doi, "status": "article-pdf", "url": links[0], "candidates": links[:5]}
             last_state = "blocked"
 
-    # 4) arXiv 按标题兜底（覆盖 arXiv 字段缺失 + 出版社反爬两类情况）
+    # 3) arXiv 按标题兜底（覆盖 arXiv 字段缺失 + 出版社反爬两类情况）
     if title:
         aid = arxiv_search(title, timeout=timeout)
         if aid:
             return {"doi": doi, "status": "arxiv", "url": f"https://arxiv.org/pdf/{aid}"}
 
-    # 5) 诚实返回（blocked / error / no-link）
     return {"doi": doi, "status": last_state, "url": ""}
 
 
