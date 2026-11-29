@@ -4303,5 +4303,461 @@
     "source_pdf_sha256": "a8480bfd22d71dcce105da905384085821aa29de25c9f888ab92c296d928478b",
     "license": "non-OA",
     "evidence": "skill-runs/organize_2026-11-28/delivered_manifest.json"
+  },
+  "10.1016/j.agrformet.2026.111459": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c9e2e94290e8e051ff9a6eba77586dbaf416571388053b422b902d6d0079b896",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.agrformet.2026.111492": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "8ab57a916e3af8b4a766a134cc3e794323e71eeb706682fbd0cdb7d0995fea53",
+    "license": "CC BY-NC"
+  },
+  "10.1016/j.agwat.2026.110740": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC-ND。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "f64be84e4607f1fa64a356865a059c4c7da8c05a1e2ddc6c3f541085c4899bfc",
+    "license": "CC BY-NC-ND"
+  },
+  "10.1016/j.agwat.2026.110790": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC-ND。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "628c55898336566eea03e96f0b93fc7beea4f4b87c4445d72ac6cd9c8b53c94c",
+    "license": "CC BY-NC-ND"
+  },
+  "10.1016/j.agwat.2026.110820": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "985aa01ea4503aac702075325d083ce28cdcd48a25ba4b8b9451f588f69227ac",
+    "license": "CC BY-NC"
+  },
+  "10.1016/j.agwat.2026.110830": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC-ND。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c571bd1f90f70cd835da9a16db72be20b9c952f9ed7fbb17349e746ffd446fda",
+    "license": "CC BY-NC-ND"
+  },
+  "10.1016/j.biosystemseng.2026.104586": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "deea0a0805b144dd9bb3e039b5de3f2e943a505a903e77e494f7764dc52d90ca",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112002": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "d3f5a84d0a1bf5b950ba539f79e75775abbd61ac55fbdfc1f59e95993ffb9f35",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112332": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "920a3324f278d8d789a95be7f5a49a2a3591f4ac15c2804430c7582329d28334",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112370": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "7b382afeb1207446a116ef1a395b98f313fc720753cb5fa2b8e34ce3ba6771f7",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112404": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "e65aa7689b047b81714e0ac954fcd252bf47cb027a05068b4ad805a2395ea60c",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112425": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "f1e38883a00bc409d1546e26b1e6b313122aff65eea586fbd485d724fef7c371",
+    "license": "CC BY-NC"
+  },
+  "10.1016/j.compag.2026.112427": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "587c1eb326231fafbbf077752359e66242e7128a9bf08002eb210a88997593d6",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112435": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "a24193479423c72d2c467259727c395a6e9e4dcbaec6ea3fd906489aea3ee1bf",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112449": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "3914cd4213b4eea17a4fbc71d9b4c4465764a5ede767b4312fea36e3701b6bba",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112453": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "74b1e571fa3c05c87beb079c0b783989e4bccaebf0415cada9c217efd80236a9",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112456": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "12ed6675a573500e72ad1fdcdac28d43314736a3456b3339744d3b8dd1af8387",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112457": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "7c3ac68c19c1d5122b2b0d6eff9e0bc9d7c89d90b027d36a52ec645c39f364b9",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112459": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "0b6ad9070ddf77a4a17d37e74d3a6ac1c9d99ff51ad0dff411b7a7450718132b",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112460": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "7c6e9050b265659cdb6ba6a1ec327bce5d18b98a3dfc255412bc50276f2282d6",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112461": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "827a7da4eee70364c2b3c03bfb992161eabd5129af80cd2557afd1ee8c6ab25b",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112462": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC-ND。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "cdd41f3629d26d60886096ddbc8d49558b449687b3719fd385372f9019ad9c24",
+    "license": "CC BY-NC-ND"
+  },
+  "10.1016/j.compag.2026.112465": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c108e145124eaf3968241059cb2877eb4c1b975f42d1d4ab5aed0517125ec595",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112467": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "20c980bf486ec1d5a7b97cf739e59d17c80d86a1796c7f7d887765af099d8037",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112468": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "1a42af7f4b4f945ccc4769862cabac99514dd36202a24a1134e7d0741af394fe",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112469": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "a457ff3aef43d9d6df8cf22bf6ed160d5a6b58a20e3287f9bf2d33e829034afd",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112470": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "6bf6501d3957240bf00d91b68902330f2a1087daf18b75a8e70f6a8805dbc0a4",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112471": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "ad195c2b6fe7b7010dd1d2f40f5bad6a096a537c0374682238de725f74815c98",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112473": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "5862fa3f59cf520552e0d6343f0cfcd082b432a5370070bb933ec117c1c12e78",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112474": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "5dab577d31ba3f6371865b38c0545aee6d12455c5591f7f131463d0ca238d380",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112475": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "e41c5e1f7eb043848c52fea9699e44dca0efe538c9ba0335f898d876f8b957b7",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112478": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "d4d095fbc532aa6c0b9ac8b60e69575bdabf28090ceea96112aef189e0539b33",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112479": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "05678055d87798ea39d32c175f104232188ca4cfd97227eadaf6f8b0537f1aed",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112481": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "f7a3541414cf88e4448edc3ff1e44bf9f6e07c186b1761ed45e9b0982b4c03d0",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112489": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "cfa19d9c9bdf198bd664ba663806d1ec4249e0e657e085105c570952fa4da64b",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112490": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "f4d5ed4663cf1b2d178c3bcbe88a07ec8662b6f0ad4dd10fbf0c264c683e0ae2",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112493": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "ac6967127d38c81bf1fa643a8091d7bd148b111a878b90841e9388eccdce4744",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112494": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "274d57e98479db0137e521779e7c9b0ec818ae16e61cf98023517d6d89a809f9",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112495": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "360ade810cff4b4cd61399f8dd93d59b89e09d2b18e27309c0d95b17338d28be",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112496": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "6310e36d17285cefa38cee330b1779726e7def8d69220fc5ee21411c734d5799",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112498": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "79ed694ec779c05425f9099d19e2b1f7960703ee45801d015be3c364b9f859ad",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112502": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "6cb1811e69ccc3ff29f2a08ff72c7b753c7a2a621ca035d5a1b37649989517d0",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112513": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "475b6d6645cdbe5e54eaf3e1b45439edef47b0e8af0191e3c09102f3e422e201",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112514": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "6dc3c76a75614c13f246027670a79583a917f0ae1b2ffed24eafbd812a8f491e",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112516": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "35cfce0c9f0bbc16c09e619977f6df362f8dac47bf284018a5e673b4cd974b6a",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112521": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c9e76b075e1236bfab3114f999ebf0c3bddc2f8cd53120de4a46fdc25c447594",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112522": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "84a669e89d407a13b499710e17874af9a4800efbd2f6929f4a68def07fbced63",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112524": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "1d808592d923ec496f67368a062d922ec6c1e3a0fef71d025d56d95be5aa59ae",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112525": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "72b6eb0a710485161f265e74526e5310715a952ce5b6380f4ea5cbbc63c0057f",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112528": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "0a60e77cd5e754043950a25df4c326525495d8f78992a0d0ef8b977962e0847c",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112531": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC-ND。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c555b1d9fec7fbdc14236c2afa2adc892d25204a4726e132f6c74ff790722dcb",
+    "license": "CC BY-NC-ND"
+  },
+  "10.1016/j.compag.2026.112533": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 CC BY-NC-ND。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c17c7a6e4b8270eb88578ca417721193a772370f7e68c09095658a15e0fb8229",
+    "license": "CC BY-NC-ND"
+  },
+  "10.1016/j.compag.2026.112535": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "6b3f90129fc537d0809d9faaa1fd866127aec5d578848f6622f53c7b6bb6453b",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112537": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "009831f689fba8e7ee84fccb674c2834bab670a27eafdd62bb9f5ce18ff9f3b6",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112721": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "3b56042f77c22681a1ef086e9d5ceb7409f671c95fc9cbbf16bbfe9c5213b8c4",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112729": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "2ad455195d31ce83defe6f9d6e71d80cf2a8d72514ca6160b4c41547ae2e41b7",
+    "license": "未确认公开转载许可"
+  },
+  "10.1016/j.compag.2026.112744": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验并用于中文六段式总结，原件留本地。许可记录为 未确认公开转载许可。",
+    "date": "2026-11-29",
+    "evidence": "skill-runs/organize_2026-11-29/delivered_manifest.json",
+    "source_pdf_sha256": "c07f4950df00ad188eba5202ed23cd406b04e02f07eb77943c0dbe178cf9fb98",
+    "license": "未确认公开转载许可"
   }
 }
