@@ -8,8 +8,7 @@
 - **日期来源**: Available online 12 October 2026
 - **内容状态**: 完整 · 已基于出版社正式版全文完成中文六段式总结
 - **研究方向**: 人工智能
-- **DOI**: 10.1016/j.neunet.2026.109749
-
+- **DOI**: 10.1016/j.neunet.2026.109749 | 📄 [LOCAL_10.1016_j.neunet.2026.109749.pdf](papers/LOCAL_10.1016_j.neunet.2026.109749.pdf)
 ## 一句话概括
 MADL 从全局、时间和空间三个层级比较动作差异,改善细粒度动作质量评估。
 
@@ -26,4 +25,4 @@ FineDiving、MTL-AQA、JIGSAWS、Rhythmic Gymnastics、Fis-V 五个基准覆盖�
 多层比较提升质量判别,但细粒度互动增加 FLOPs;测得速度属于特定标准视频和环境,不能泛化为所有长视频都实时。
 
 ---
-DOI: 10.1016/j.neunet.2026.109749
+DOI: 10.1016/j.neunet.2026.109749 | 📄 [LOCAL_10.1016_j.neunet.2026.109749.pdf](papers/LOCAL_10.1016_j.neunet.2026.109749.pdf)

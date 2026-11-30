@@ -8,8 +8,7 @@
 - **日期来源**: Available online 17 October 2026
 - **内容状态**: 完整 · 已基于出版社正式版全文完成中文六段式总结
 - **研究方向**: 人工智能
-- **DOI**: 10.1016/j.neunet.2026.109763
-
+- **DOI**: 10.1016/j.neunet.2026.109763 | 📄 [LOCAL_10.1016_j.neunet.2026.109763.pdf](papers/LOCAL_10.1016_j.neunet.2026.109763.pdf)
 ## 一句话概括
 DT-Pro 从结构化潜在计划空间推断计划,增强 Decision Transformer 的长时域决策。
 
@@ -26,4 +25,4 @@ DT-Pro 从结构化潜在计划空间推断计划,增强 Decision Transformer �
 将计划作为可学习的紧凑结构而非单个手工子目标;仍依赖离线轨迹和训练环境的计划结构,仿真表现不能直接推断真实系统的安全性或泛化。
 
 ---
-DOI: 10.1016/j.neunet.2026.109763
+DOI: 10.1016/j.neunet.2026.109763 | 📄 [LOCAL_10.1016_j.neunet.2026.109763.pdf](papers/LOCAL_10.1016_j.neunet.2026.109763.pdf)

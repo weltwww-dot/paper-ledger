@@ -9,8 +9,7 @@
 - **日期来源**: 出版社正式 PDF 首页 Available online
 - **内容状态**: 完整 · 已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取
 - **研究方向**: 智慧农业
-- **DOI**: 10.1016/j.biosystemseng.2026.104586
-
+- **DOI**: 10.1016/j.biosystemseng.2026.104586 | 📄 [LOCAL_10.1016_j.biosystemseng.2026.104586.pdf](papers/LOCAL_10.1016_j.biosystemseng.2026.104586.pdf)
 ## 一句话概括
 LitchiInst显式利用荔枝果簇与主结果枝的结构关联，分割机器人需要抓取或剪切的枝条，并恢复三维采摘点。
 
@@ -27,4 +26,4 @@ LitchiInst显式利用荔枝果簇与主结果枝的结构关联，分割机器�
 该工作将果枝关系建模连接到实际采摘执行。数据规模与场景覆盖仍有限，严重遮挡和固定观察视角会削弱枝条辨识，仍需扩大田间验证。
 
 ---
-DOI: 10.1016/j.biosystemseng.2026.104586
+DOI: 10.1016/j.biosystemseng.2026.104586 | 📄 [LOCAL_10.1016_j.biosystemseng.2026.104586.pdf](papers/LOCAL_10.1016_j.biosystemseng.2026.104586.pdf)

@@ -8,8 +8,7 @@
 - **日期来源**: Available online 17 October 2026
 - **内容状态**: 完整 · 已基于出版社正式版全文完成中文六段式总结
 - **研究方向**: 人工智能
-- **DOI**: 10.1016/j.neunet.2026.109770
-
+- **DOI**: 10.1016/j.neunet.2026.109770 | 📄 [LOCAL_10.1016_j.neunet.2026.109770.pdf](papers/LOCAL_10.1016_j.neunet.2026.109770.pdf)
 ## 一句话概括
 IFMDock 在分子对接的生成过程中纳入相互作用约束,以较少推理步骤生成更合理的结合姿态。
 
@@ -26,4 +25,4 @@ PoseBusters 和 DeepDockingDare 基准比较 RMSD 精度、物理有效性、内
 贡献是将几何对称性和相互作用信息统一到生成过程;评估属于 native docking 设置,未证明对未知结合口袋、蛋白大幅柔性变化或真实药效的普遍有效性。
 
 ---
-DOI: 10.1016/j.neunet.2026.109770
+DOI: 10.1016/j.neunet.2026.109770 | 📄 [LOCAL_10.1016_j.neunet.2026.109770.pdf](papers/LOCAL_10.1016_j.neunet.2026.109770.pdf)

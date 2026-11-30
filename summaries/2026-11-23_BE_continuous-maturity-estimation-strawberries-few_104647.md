@@ -9,7 +9,7 @@
 - **日期来源**: 出版社正式 PDF 首页 Available online
 - **内容状态**: 完整 · 已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取
 - **研究方向**: 智慧农业
-- **DOI**: 10.1016/j.biosystemseng.2026.104647
+- **DOI**: 10.1016/j.biosystemseng.2026.104647 | 📄 [LOCAL_10.1016_j.biosystemseng.2026.104647.pdf](papers/LOCAL_10.1016_j.biosystemseng.2026.104647.pdf)
 - **代码**: https://github.com/100gyeom/Strawberry_maturity_estimation
 
 ## 一句话概括
@@ -28,4 +28,4 @@
 贡献是以果内时序关系学习连续成熟度表示，兼顾域外估计、排序和轻量推理。监督仅来自果面颜色，不能等同于糖度、硬度或完整生理成熟度；源数据未覆盖低于20%的早期成熟阶段。原文还指出果内学习对跨品种统一尺度可能有限，部分目标域排序不及其他度量方法；真实部署仍受漏检、错误分割和果实重叠影响，需要额外成熟指标及上游视觉稳健性验证。
 
 ---
-DOI: 10.1016/j.biosystemseng.2026.104647
+DOI: 10.1016/j.biosystemseng.2026.104647 | 📄 [LOCAL_10.1016_j.biosystemseng.2026.104647.pdf](papers/LOCAL_10.1016_j.biosystemseng.2026.104647.pdf)
