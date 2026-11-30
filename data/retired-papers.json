@@ -7197,6 +7197,30 @@
       "retraction_notice_doi": "10.1007/s10207-026-01352-9",
       "retracted_on": "2026-10-30",
       "evidence_file": "skill-runs/update_2026-11-01/retraction_review.json"
+    },
+    {
+      "doi": "10.1002/ps.71355",
+      "published": "2026-09-26",
+      "reason": "selective_agriculture_scope",
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "doi": "10.1007/s00122-026-05374-8",
+      "published": "2026-09-29",
+      "reason": "selective_agriculture_scope",
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "doi": "10.1016/j.agwat.2026.110742",
+      "published": "2026-10-01",
+      "reason": "selective_agriculture_scope",
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "doi": "10.1038/s41477-026-02423-4",
+      "published": "2026-10-12",
+      "reason": "selective_agriculture_scope",
+      "reviewed_on": "2026-11-30"
     }
   ]
 }

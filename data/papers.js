@@ -127,31 +127,6 @@ window.PAPERLEDGER_SEED = [
     ]
   },
   {
-    "title": "Optimizing pesticide delivery in cotton: impact of unmanned aerial spraying system configurations on canopy deposition and implications for pest control efficacy",
-    "authors": "Mengran Yang、Huiyuan Zhang、Xiaofu Feng 等",
-    "journal": "Pest Management Science",
-    "year": "2026",
-    "published": "2026-09-26",
-    "contentState": "complete",
-    "contentNote": "已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取",
-    "doi": "10.1002/ps.71355",
-    "arxiv": "",
-    "pdf": "",
-    "link": "https://doi.org/10.1002/ps.71355",
-    "direction": "智慧农业",
-    "summary": "研究结合新疆棉田喷雾试验与随机森林分析，评估无人机配置对冠层沉积和分布均匀性的影响，为喷头、旋翼与飞行控制方式的组合选择提供依据。",
-    "question": "棉花冠层密集，中下层叶片难以获得充分覆盖。不同机型的旋翼、动力和喷头配置相互关联，需要通过田间沉积测量明确设备配置与目标冠层位置的匹配关系。",
-    "method": "在新疆石河子棉田比较十种无人施药机型，采用染料示踪液、分层收集纸带及扫描图像分析，测量横向和纵向沉积、覆盖率与垂直穿透。随机森林根据节点误差下降量计算配置特征的重要性，辅助解释不同沉积指标的变化。模型分析在试验后开展，自动飞行采用预设航线与机载控制。",
-    "experiments": "田间示踪实测中，自动飞行机型横向沉积分布的变异系数约为50%，离心喷头机型的横向覆盖率约为4.5%（PDF第6—7页）。横向均匀性模型中，喷头数量、喷头类型与主旋翼数量的重要性分别为0.3747、0.3527和0.2178（PDF第7页，图5）。各机型的沉积密度均随冠层深度增加而快速下降，单旋翼机型整体表现出较强穿透能力（PDF第9—10页，图10—11）。",
-    "contribution": "研究将田间沉积测量与配置因素解释结合，为按冠层目标选择施药装备提供参考。机型间存在多因素混杂，重要性排序用于探索关联。试验使用染料示踪液，害虫死亡率、病害防效及实际农药减量效果仍需专门验证。\n---\nDOI: 10.1002/ps.71355",
-    "sample": false,
-    "id": "r-x0ytte",
-    "tags": [
-      "精准施药",
-      "田间作业质量监测"
-    ]
-  },
-  {
     "title": "Optimizing multi‐trait selection for profitability in Illinois wheat using a factor analytic mixed model and an economic selection index",
     "authors": "Lucas Berger Munaro、Daniel J. Tolhurst、Jessica E. Rutkoski",
     "journal": "The Plant Genome",
@@ -200,30 +175,6 @@ window.PAPERLEDGER_SEED = [
     "tags": [
       "田间定位导航",
       "精准施药"
-    ]
-  },
-  {
-    "title": "Coordinating structure-guided design and cis-regulatory optimization to engineer elite herbicide-tolerance alleles in crops",
-    "authors": "Rui Zhang、Zhuangzhuang Chai、Meihua Wang 等",
-    "journal": "Nature Plants",
-    "year": "2026",
-    "published": "2026-10-12",
-    "contentState": "complete",
-    "contentNote": "已基于出版社正式版全文完成中文六段式总结，正文在出版社页面获取",
-    "doi": "10.1038/s41477-026-02423-4",
-    "arxiv": "",
-    "pdf": "",
-    "link": "https://doi.org/10.1038/s41477-026-02423-4",
-    "direction": "智慧农业",
-    "summary": "研究把蛋白结构分析和表达调控联合用于作物耐除草剂育种，在水稻和小麦中检验了两层设计能否兼顾耐受性与农艺性状。",
-    "question": "对除草剂靶点的改变可能使作物获得耐受性，也可能影响酶原有功能和产量。单从蛋白性质或表达量入手时，设计空间有限，研究因此考察两类证据能否互补。",
-    "method": "作者用蛋白结构和功能测定筛选值得比较的候选，并结合表达调控证据组织后续作物比较。评价覆盖酶功能、植株耐受性和不同组合的主要农艺性状，同时用小麦检验跨作物适用性。",
-    "experiments": "在论文的水稻试验中，一个联合设计组合在更高药剂暴露条件下仍表现出耐受，千粒重、分蘖数和单株产量与野生型未检出显著差异。其他组合出现减产，部分小麦材料也显示出耐受性提升。",
-    "contribution": "研究说明结构分析可与表达证据共同指导候选筛选，并显示耐受性和产量取决于具体组合。现有结果来自论文所测材料和条件，多地点、多季节稳定性以及杂草管理效果仍需进一步验证。\n---\nDOI: 10.1038/s41477-026-02423-4",
-    "sample": false,
-    "id": "r-u0z2h7",
-    "tags": [
-      "育种试验设计"
     ]
   },
   {
@@ -735,32 +686,6 @@ window.PAPERLEDGER_SEED = [
       "区域长势与灾害监测",
       "水分胁迫监测",
       "作物胁迫响应建模"
-    ]
-  },
-  {
-    "title": "Enhancing wheat water productivity through optimized water supply–demand matching under no-tillage and reduced nitrogen fertilization in arid irrigated regions",
-    "authors": "Yan Tan、Falong Hu、Qiang Chai 等",
-    "journal": "Agricultural Water Management",
-    "year": "2026",
-    "published": "2026-10-01",
-    "contentState": "complete",
-    "contentNote": "已基于出版社正式版全文完成中文六段式总结",
-    "doi": "10.1016/j.agwat.2026.110742",
-    "arxiv": "",
-    "pdf": "papers/AWM_2026_enhancing-wheat-water-productivity-through-optimized_110742.pdf",
-    "link": "https://doi.org/10.1016/j.agwat.2026.110742",
-    "direction": "智慧农业",
-    "summary": "甘肃武威两年田间试验表明，免耕结合适度减氮可改善小麦水分利用时序并提高水分生产率。",
-    "question": "干旱灌区的高氮投入与强耕作可能增加无效耗水。研究关注水分供给是否能在关键生育阶段更好匹配作物需求。",
-    "method": "比较常规耕作高氮与免耕下三个氮水平，保持各处理灌溉安排一致。测定土壤储水、微型蒸渗仪蒸发和干物质，以水量平衡估算蒸腾并构建供需同步指标。",
-    "experiments": "相对常规耕作225千克氮每公顷，免耕180千克氮处理增产7.8%，水分生产率提高6.2%–8.8%。早期蒸发降低、中期蒸腾增强，供需同步指数超过0.74。",
-    "contribution": "研究把免耕减氮效益落实到蒸散分配及关键阶段的水分匹配。试验仅覆盖单点两年，蒸腾由差值估算，深层生理机制仍需直接测量验证。\n---\nDOI: 10.1016/j.agwat.2026.110742 | 📄 [AWM_2026_enhancing-wheat-water-productivity-through-optimized_110742.pdf](papers/AWM_2026_enhancing-wheat-water-productivity-through-optimized_110742.pdf)",
-    "sample": false,
-    "id": "r-hk24ow",
-    "tags": [
-      "蒸散与水分反演",
-      "施肥处方与变量作业",
-      "种植系统资源与环境评估"
     ]
   },
   {
@@ -2604,31 +2529,6 @@ window.PAPERLEDGER_SEED = [
     "tags": [
       "多源遥感融合与时序重建",
       "水分胁迫监测"
-    ]
-  },
-  {
-    "title": "Photosynthesis-informed breeding to enhance Soybean (Glycine max) yield potential: a framework integrating high-throughput phenomics, genomic prediction and G×E×M",
-    "authors": "Harmeet Singh-Bakala、Francia Ravelombola、Caio Canella Vieira 等",
-    "journal": "Theoretical and Applied Genetics",
-    "year": "2026",
-    "published": "2026-09-29",
-    "contentState": "complete",
-    "contentNote": "已基于出版社正式版全文完成中文六段式总结",
-    "doi": "10.1007/s00122-026-05374-8",
-    "arxiv": "",
-    "pdf": "papers/TAG_2026_photosynthesis-informed-breeding-enhance-soybean_s00122-026-05374-8.pdf",
-    "link": "https://doi.org/10.1007/s00122-026-05374-8",
-    "direction": "智慧农业",
-    "summary": "综述提出以可遗传、可高通量测量的光合性状连接大豆表型组与基因组预测，并显式纳入 G×E×M，以推动光合潜力向稳定籽粒产量转化。",
-    "question": "大豆光能转化效率仍低于理论上限，但光合作用的动态性、环境敏感性以及田间测量困难，使光合改良难以进入常规育种流程。单个叶片或转基因材料的光合增强，也不必然形成跨环境稳定的籽粒增产，因此需要把生理机制、遗传变异和实际管理条件连接起来。",
-    "method": "综述叶片与冠层结构、非叶器官光合及相关遗传架构，评估转基因和功能研究，并梳理无人机多光谱、高光谱、叶绿素荧光及地面便携传感技术。提出先标准化具有生理意义和遗传力的光合性状及代理指标，再结合种质多样性、GWAS、多性状基因组—表型组预测和环境协变量；通过反应规范、作物机理与机器学习混合模型等表示基因型×环境×管理互作，并在目标环境验证。",
-    "experiments": "本文没有新建试验群体，也没有生成或分析新的数据集。其汇总证据显示，大豆田间辐射利用效率通常约为0.8–1.5 g生物量/MJ截获辐射，实际太阳能转化效率约2.4%，而所引 C3 理论上限为4.6%–5.1%；综述还引用大豆气体交换性状与产量约0.80的遗传相关。这些数值用于说明生理改良和多性状预测的潜力，不能视为所提育种流程自身的验证结果。",
-    "contribution": "贡献是将分散的光合生理、田间高通量表型和预测育种研究组织成可执行的整合框架，并坚持以最终籽粒产量为选择目标。局限在于光合性状常有较低遗传力，许多关联位点缺少功能验证，源库关系、固氮及环境管理互作仍未充分解决；转基因增效向稳定田间增产的转化证据有限，框架本身还需要标准化、多环境和多遗传背景试验。\n---\nDOI: 10.1007/s00122-026-05374-8 | 📄 [TAG_2026_photosynthesis-informed-breeding-enhance-soybean_s00122-026-05374-8.pdf](papers/TAG_2026_photosynthesis-informed-breeding-enhance-soybean_s00122-026-05374-8.pdf)",
-    "sample": false,
-    "id": "r-1xum1sh",
-    "tags": [
-      "表型组与基因组融合",
-      "基因组预测"
     ]
   },
   {
