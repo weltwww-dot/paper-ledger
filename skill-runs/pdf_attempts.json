@@ -4787,35 +4787,38 @@
   },
   "10.1002/ps.71384": {
     "reason": "not-oa",
-    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "25317ab75bff27d8f908c8fd8a294e452b3bd9f7709214240e6452ec182efcf2",
-    "license": "未确认公开转载许可",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "note": "取得出版社正式版完整正文（在线免费阅读，未标注再利用许可），原件留本地，台账用本地绑定提供按钮。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a49b167be3a416fa1f98007b665fa16733d627d44939a47dcb63135f34c38b1c",
+    "license": "出版社在线免费阅读，未标注再利用许可",
+    "evidence": "skill-runs/pdf_round_2026-11-30/delivery_wiley_local.json",
+    "official_article_url": "https://onlinelibrary.wiley.com/doi/10.1002/ps.71384"
   },
   "10.1002/ps.71493": {
     "reason": "not-oa",
-    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "f612227091888f89b0861c964ac8b1019521a16e5945cc43cb30d43473141f6e",
-    "license": "未确认公开转载许可",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "note": "取得出版社正式版完整正文（在线免费阅读，未标注再利用许可），原件留本地，台账用本地绑定提供按钮。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bb74e1b7b183150afb51dab82c3b54b125816062f09026fdef884a6debc651f6",
+    "license": "出版社在线免费阅读，未标注再利用许可",
+    "evidence": "skill-runs/pdf_round_2026-11-30/delivery_wiley_local.json",
+    "official_article_url": "https://onlinelibrary.wiley.com/doi/10.1002/ps.71493"
   },
   "10.1002/rob.70343": {
-    "reason": "no-file",
-    "note": "已核 CC BY 4.0，交付原件含机构下载标记。网站提供 DOI，待取得无机构标记的官方公开副本后再绑定。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "b727db9b76e705acc91bdaaa9087a71c52e3b9e72995436191959e786c38582d",
+    "reason": "not-oa",
+    "note": "已核验正式全文与许可。现有副本含机构下载标记，留本地，等待无标记公开原件。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "21105c54b4291ca203c91ae700436a0a9c0b2325fafebb97a99092ca3b1310c2",
     "license": "CC BY 4.0",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/wiley_marked_local.json"
   },
   "10.1002/rob.70366": {
     "reason": "not-oa",
-    "note": "正式版已核并供全文整理，原件留本地，网站提供 DOI。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "5fbaaf95250e767cff1ad40b11ff6902ebc695ee58b329d4364b059dd7f13d1a",
-    "license": "未确认公开转载许可",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "note": "取得出版社正式版完整正文（在线免费阅读，未标注再利用许可），原件留本地，台账用本地绑定提供按钮。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0a9839ab78ec161f0e30035e757a56dac80779482cc054ffc0cad64c3dcc2381",
+    "license": "出版社在线免费阅读，未标注再利用许可",
+    "evidence": "skill-runs/pdf_round_2026-11-30/delivery_wiley_local.json",
+    "official_article_url": "https://onlinelibrary.wiley.com/doi/10.1002/rob.70366"
   },
   "10.1002/rob.70383": {
     "reason": "not-oa",
@@ -4826,28 +4829,28 @@
     "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
   },
   "10.1002/tpg2.70306": {
-    "reason": "no-file",
-    "note": "已核 CC BY-NC-ND 4.0，原件留存本地，网站提供 DOI。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "16902fae7d2a1c7962a88cb618e41887e127388f4c1f5aaae10bbe29b35e43fb",
+    "reason": "not-oa",
+    "note": "已核验正式全文与许可。现有副本含机构下载标记，留本地，等待无标记公开原件。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "24e27caa256b0c93e19078712ffa5caf9ed8332bdba8e1dfc3a11b5bb5d99738",
     "license": "CC BY-NC-ND 4.0",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/wiley_marked_local.json"
   },
   "10.1002/tpg2.70313": {
-    "reason": "no-file",
-    "note": "已核 CC BY 4.0，交付原件含机构下载标记。网站提供 DOI，待取得无机构标记的官方公开副本后再绑定。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "a76fab12ece3e319027dab43facb9ca2dfb8ff9e86fc566f49f96449e0f876a6",
+    "reason": "not-oa",
+    "note": "已核验正式全文与许可。现有副本含机构下载标记，留本地，等待无标记公开原件。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "c186fe9d0e9c2c1167172daa63d57c3fc7c712bd69b5c1c1b1164ff00cde573c",
     "license": "CC BY 4.0",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/wiley_marked_local.json"
   },
   "10.1002/tpg2.70350": {
-    "reason": "no-file",
-    "note": "已核 CC BY 4.0，交付原件含机构下载标记。网站提供 DOI，待取得无机构标记的官方公开副本后再绑定。",
-    "date": "2026-11-29",
-    "source_pdf_sha256": "6e5dd3a5bc77f5808f79dff3966dd8ec6b5800a16f66a2416c7c1b9cbe4f3098",
+    "reason": "not-oa",
+    "note": "已核验正式全文与许可。现有副本含机构下载标记，留本地，等待无标记公开原件。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "69cac3ecdaa54fefc4a3fe86b45e429c6522a6d3e958dc48156aea281327934e",
     "license": "CC BY 4.0",
-    "evidence": "skill-runs/organize_2026-11-29/supplement_delivery.json"
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/wiley_marked_local.json"
   },
   "10.1007/s10207-026-01355-6": {
     "reason": "no-file",
@@ -4866,5 +4869,1069 @@
     "license": "出版社独家许可",
     "evidence": "skill-runs/gap_2026-11-29/delivery_all.json",
     "official_article_url": "https://link.springer.com/article/10.1007/s10994-026-07203-x"
+  },
+  "10.1016/j.cose.2026.105229": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "827cd0f1e08e837dae4e3c74ba3fc57de1afb848bb78e7780a65f85a4cabee53",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.cose.2026.105232": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a610312f310ea3ab517d97084dbaf226a145480708a2f6d292fcef8efc3aa38a",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.cose.2026.105250": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "57b4ff03d3323e607bacd50e66638ba14d9c7c6b9aa5d23dea941b5482c69964",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.cose.2026.105251": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0e464c4fa14cf92cd53fff3e5b0e7800e7cd068511582b4a1ff0e34cf8b9c073",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.cose.2026.105255": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a224f9868c3c8359f961309cfe3a64b6a5d0858bee0e7fca9acc1d7c356f3873",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.cose.2026.105258": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0753c29648764ba14f8a226c45438e3437fc304dd440737576d0385e88aecf2c",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07125-8": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "1c8dab8c0361ba324a7f9002f4c41bd43577f549967eb6d82c753281c60d6b2d",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07131-w": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "c0b78022762c017044028c66f2e3f220a88ab48464513d8958e601818ffba857",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07154-3": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "ec8cf240f72cae451fd63a038552dd10dc9d4b001ec399a6ddaf33de22ca62c2",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07087-x": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "6e2c08863f7a97b86df0c609b2923b862aaae7a4fe1c4b41665f018f9ceb3ffa",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07135-6": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "d25740dba8b4c5d54679ccf23a5d77e46ba1c3176710ced73c6b69995a26759b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07138-3": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "13121d5b087c96bcce2b89e5e46d75947698bef4e64674fe32c36af43802d545",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07141-8": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "ab66ea956e7967fa034cd9a33c9b916fc386238d794b5858d9d285b3354fd81f",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07142-7": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "81eb79c891b3c4b141cc8921c9fc991e33853c5c2154b0d475223703f9e2c31e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10994-026-07144-5": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e621341c3c89c5d0300913646587a71fb8d007000e45e97e314768573f0d3ec0",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1007/s10207-026-01298-y": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "abcfc6e6dc034e7d2972a40881d599c79847525bf05f4d8d87f39badb6abeb8e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109945": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "88ce9cc9ed838efd4a4b740d08b697baf8aa71ac0cfc58ddc70027ac7146df06",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109965": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "6cff82eb223ea679cabfa49afa5408e952136a162b316e5806b7741aef833ae3",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109958": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "be7e73135161e0f7f351527967f46255705f004f6df3764835ebd4491d8a80a6",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109942": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "d9934e1865e37f202635f522c6fe331b2996b17d55c95712e6860ae013db5690",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109834": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b311ad3a206911cd3505fb9f50542e807af768a691dd526fa9adc4ed2195c898",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109876": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "79fd34f8418fa8d6edd7ad05d39bea13ae3e004090ddc65a34f8641b5c1a942a",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109929": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "31cb348ee95d8ae64426cf16d2e9ed96e3ca51b1fa4648c21407a93df086b2b7",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109873": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a80bdbac01fd518722b79b4b71679097720a464e87c6e0c17cc80638e2660479",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109927": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bcefcc040b591c480736ec68d38490ef383b84d85e9578d00f7a2ca75e8804cf",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109748": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f1e9e250d381e3fec943f4036e3b5f272bae30b2775a9911f8a89eeb85d3ecb6",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109763": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a730f613778281e9af714b65d7f26d8e0c7f4e88fced2c630e27b8d17bde69c2",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109770": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "2518f3996ccc85f4d791ae51359dac12135d086553a0d6c5bd6463bdf770fc39",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109781": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e724d8bf1ad3e7b91fc6b938c7d1c272a06f8586dc76d0ea4bc4b543a276b103",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109764": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "ba958ff06acd22ccefd0fdc17081826cc6b3de073eab48b4a0a568107e32721e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109735": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "4abdf5dcc148aea7af970a3049b976ee4e865b156734a96b1945a525bbb31fde",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109744": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "221076b10a75a2d8d660af266c491f1da8070bc8602d5f20b5d9e625a68619c1",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109756": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0d59d347e22f45dbb22481d8b4ab3f596cb58a548a6be3cc42f3b7a5e64f32dd",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109769": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a4a8c86d3c272430b9e3779354f486a158a31e53d27d9dde636044f15ac9df9a",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109736": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5ddd00f643feb4920622be0abbf4d43539e77cf198093d91c1eb7515dca70b60",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109757": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "557fa9c7a1d056a332df3b5a8d59b160142817e9450b0bea5ef00ee39943d2a3",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109761": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5938da6388bdbb5c5864eeb4180c3d58f4f54c0a7f803d812727c63d7ad5d19f",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109766": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "07414ddebb4fc4e1d7bf7e7530c1f1d09f383ca2c6fb52fd862f741dd242fb6e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109767": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "7de7e97037ca66cc08a04f1e64ef430b18d296eaa518b1ee05385ea746e52709",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109768": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5f0bc92c9665347a7cffc8b6def75e290c285e509fbc7800663137e04c4d19ae",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109743": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "39b2c541ce41d9148189fa71adc58a61edd2e34c7468b3d0b26e53f2f7e4a928",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109746": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "3489050670f684a6f6979359fc92893afd761ed417277373638eec136b5e50f5",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109750": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a5022f475d1cae7a08e79aaf1c33de31651f5819562efb4df03d0a813446b0b9",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109752": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "019f411365832b103a787c7384ea5734e5f64a8371418c60b1eba5ecda29f6e1",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109753": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "d0ddac09d0dd856a873a0d9061421d5ab8513c94a09ec46a014ed256f72440f1",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109762": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "67a1d8217205290e45899fd79a12d29854846c214de9aec2a82b7e2a9acbba62",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109740": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "012cfe3ef4d4a784796e69206752a575d8f1d2397d1501c992731589bade2d09",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109741": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "9e2b105ff67c4541be01efe35093500591bf6231e306115c74d238b993db3202",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109745": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "3c8a0c51409ae622a3c0ded2fe7fd18ba708a8eced1cba38b4ee3da33468d4e3",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109749": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "85b55a59d19780004b9937302b03f89c63620035f2468184a4cd6105a549611e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109754": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "564b2e7434573a215996a7f828468721f0cb07b54080986bc32e8af398e15778",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109755": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bfc54cc484210bebd668a5673509f26d5e642d4e61f5aaab0ac26b714bc5b29c",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109747": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e4972c538ae2cfb411e2fb813c211e582e6b201992315c1f1bd34448aa83a99b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109751": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0798f180315da032b77349257cbd7b0d0104f5a9141b0fa5bdeca34727f40aad",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109739": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bdc0b6b4e9a60526d2fd8924acab1e2cf8d6d0b5f7763001a137205e3b2f833c",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109672": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e23e47182107003e8ea7406b96beddbdeafbf642942b2009647767425c345952",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109676": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "606a10d49043dd31262ca3c78ba31649c539ee6ceb802485e05597b287d30e25",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109678": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "d4c90338323e08086f537d06b9895bdf36a6f165a6b9673db16d55a23c1d0979",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109680": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b9dcee1003876bb417c2aad60110fd173f246e525e3551e0629641e10b538eed",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109682": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "c12ab526ed4e8b0208827b7d6fdaf4b0c4307d19210693171e86198b1bf8c467",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109685": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "2fd68b555c6ff6eb2b1f8d469a72de6051fdcf7caeb607885e5fc8ed6000ce26",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109686": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "32f83ef5df055c3ecd31ab6f80d047eb3bc825da1191fd361d892d61a5134180",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109688": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "3993ae7cfa31ffd2a4e31294a933f9a7fa6d95695142605b2223e8efa0d3ffc9",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109691": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "180830dbcd570a05566953ed8d6608177c5a0fb4a82f58937ead63d21b193bb1",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109692": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f032cf7cc9703e731639517b548c3107d9df3a2170a5a3cbde27edd1c2d86d6c",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109693": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f7b6d7483a3265d62b3b6f4c46f9f604cda172d4109fdb3f83514d295ed37a21",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3729905": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "206b8ea830e702337e36b1b1db612a28a5df29dbfd7ad9ac041a6097029c6c6b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3729858": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "7812468c110be64a2fd48a2d31f736dd0a65e41e54523f404baa7e763408ed2b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3729880": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "fbb85dd826f36f4ec014625bf6ac8931e7a2910803f09424cd527e5162239377",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3729814": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "d50ce53fcba4985db5bb100760f335c099785ca5a0208c944b1b64e0269e9ef5",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3724159": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "7dcc6ad42d46bbcb49de3d31ef85c972ce75e972b727245dae807d634fe86634",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3728019": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "616c82de5be1bb2812f2ef8de883842ea8882cd48bec48bddbcb14b173a2a03f",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3727279": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "ebb74f30fb7685c12b5567feb4cf98f35f518da2cfe6690641efca7798350062",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3726728": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "da3ea35f5a32cce6b39815f65eee050e5fe92a766683376143de8e558d4ebfb9",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3726767": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "704b3d7f1778b31bab82a480ad0dad7ddc4c167334d041ed562ed749ab37029d",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3726876": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e4316477ab09a9cd5b826b7fd08d9c9d85c9d279277c8a9435c1a51111b96ae5",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3726971": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "75d22cc3456664ed9da6cf1242ff16b06f3b62a9de3f735b3d8c953dafae919b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3725759": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e917a4b3d81e22258e7ed6402434fa48fa17c76438bb2b293f34a377bb35995b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3726048": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f957d08037f0f7d922b1b85fa40de067e7f49b409ae8bc2e6ec542ef0da64a52",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3725754": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a022e721e02007f6746503bb3edf35cafa6822e693b9842c65f89cbbad10ca76",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3725791": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bfe57fc6695413ad49246fe4c341ef350e5c5e0fa80b216eee75ebd3d102fbbd",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722474": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "38a97cbae183767652c4ae75aba4b4f7ed8c7e6d8f29bf710b4b066bb756419d",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3725108": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "7b73c391fcff6c30f6061f68c7a955fa27938ea07244b4cc79b7d27478d2e2c8",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3724498": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "aec6d28bee5a2296e1145a4397368f2943e49d6cc0a2cc04c063843a141abe2d",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3724702": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0fc8d91fde66be005722754bbccb0f173c93540958b57672e4af09b6e51038a8",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3717911": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5a9963e6bd73925b37b199fa6093a2c23c0e7658959cacae6453db4b9081e817",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tnnls.2023.3258221": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f6c0d83b11cd1f7f82f7fdf882059e7e3735bd5419aa978431299158f62f8a6e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722877": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "d3b2bf4e2130e3fadddf8224ea1fe1f8764bf9cee887cbb723dec91b791bbe07",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722938": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a7660a9babcc6539b377a3dcae00a228e206362aad027c79a537403b689d5847",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3718940": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "afa906d1ddd488474715da53f61871bc203b52007f35d226f1f7811429749681",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3721816": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b746fa4e3bcfb5e6cf3fb31efe23064aa53ae52172a2b2828d71050e6a9408e9",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3721883": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "c2c6e26699932f24c5c9a185ce237f46c30ab7c0c3e60312c1052f4c14123f78",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722671": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "9aa10b90fc4a2b71a146b3cd41b8c0fa713c8eb23d4fbb46ef30903060fdea3c",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722236": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "dd4500bf138fda2ecd6aee4af911b6264f162831c1cd2baa46009f688e143708",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722256": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "6f99bf2b769aa36066b36565aa09ffc039bc6d7e1af952d71c65fa797175f050",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722666": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5252a073439e39c7ce98204f834954fc4b444cc5867172916ab615e48352e96c",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3722749": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "c2a6e51898a57c0ddfc116dd6ab27c76714812809af3c45da6e3924841a9e121",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tnnls.2026.3680295": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f8366177b92fe87d1bf5de0544cd40873362e9a9fd4cc3aa1c6dbace1b5ca8e2",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3721629": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "09fafd6258c484221f46d3688303bf5ae4065fa7b619e868503b8be15cd36f56",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3719576": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "dd89fc95ef97a58b6b3ef54b163566c40a160e943ed4765aa00c118f454302a9",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3720614": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0633056851dc59fd89f302646eea72f1abe1a3a1873ccbe99a3f664a1fe0de73",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3720825": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5f8a7662f4f49d342bbc0abcfb0d8f2c160179ae5655a0d7052f6e23c31eb36a",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3720785": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "f33d142b5e4cdc9d484f21c242591408bb5306fc1af8df3f0e97c41d848aef3a",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3721243": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b5ba22ef65f63ed2668bb42aedb62d1ced528d4a2e8a7c479bf0d768acc2df66",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3719932": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0461bfb4fd9763eea69ac1ddbb7b498433011c8eb69612b2353bdc6964d6f928",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3720221": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "2b9966d5bcd157b473cde381ff3188245133aa5d10283ae920136bb32106e88e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3720397": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bc5cb3932a49875af5e6bee3efa18721351c84b6ca7e73ea38477db00174c1c2",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3719747": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a106780f25dcac2f401d0b3d78c29bced5aaff6de984b7056d5faa4532878d2f",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3720279": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "43d5e3680f7d51a3b3c9136f5d5480c9bac06d76b53a68503403e10182b380e2",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1109/tkde.2026.3728237": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "819dede4169a062f325635d98dad8cc8717e18329b36a6457a12a83b62c3f8c2",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109681": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "a4ee856ad058552b6db574455175ac107fd991927ba356033a5dcbb34fc6580e",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109689": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "677d456f35debe5ecb982f975273f9cbad53435d92817d886e9f2645a6e4197b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109690": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "66d3ee0eced258ce94b98558b1f6a3eaee86e5ed3d974ac61ccd17a7167d1e34",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109703": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "eb0477267b84197275a3f478d447fcd98624036cf5bac7c7cafd903db59b339b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109704": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b36e40e82228b59e485b88f172419f28e8bcc70d62201da9c2c94d1976a0f115",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109705": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "bf8ce7ad8bfa9034c2b0b520bc7fa1564e4cfa30f9064dd1cf263c5480f26502",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109706": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "1c69643764bdbef1f13037abed40b3b2bc5b6833f29272d5d80610a336a70f74",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109707": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "7ea586bb9de7e1e213c9686904a393e97987bf2b8a9596edfd366ac10e17bba4",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109718": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "61741169123b1be766c315e236ac34018825ca149d8edc4dce6a4dfa70d5e4aa",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109719": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b5e8267b960d253927b53a1fef9e5395d1c0c1c74053586a486ac718c4b7af92",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109720": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "4af3bda89a128001f1df5fe35f7516541cc0edf43cd66267a597200b7bb014df",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109721": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "de779e150c0c224d747e909e4b09f223c835f25dcc699f1e7d34306885098cf4",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109722": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "da0223c0bbe23806e1aa16a8b54a3ba020287a620ae6a5accc5c7a368710fd9b",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109723": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "ae6161a1ea6b28c15f797d0a3f5ca85c674b42543e4a4fd4070ce2d87f370d54",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109724": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0feaffb37b32695592ddac9da0bd78c25daad4b25b8492888dc5798db2169682",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109727": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "0e79de81d814ac3bb883237941844008a064762f096ff9c88f6d0d2563ce89a6",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109901": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "39b52a9b0f1abf3da0b4941d85238247b192351429b2281a66c49a2ee99dd5d0",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109728": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "7d7c56979831bc1f2d41902d2a781739e14075adbc44118f805f17e822834e52",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109730": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "5b73d66f1da37aaefaca701cbaaf314b76ca02054307cf4edf0751b4fbc2a2e8",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109731": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "e08278aaceb0f46ac8402207eee906f29bd5cd72acdb2bd9f19d7df6bf48b7c7",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109732": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "b139eca1727cf9b4d7383297aa1dcf3860cd9b42a2dc2ee4718c60b6b539d3ee",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109733": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "00cf9b11b88d87ce42c34943e69bcabd09fc68313813fcc584ba392770d578f1",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
+  },
+  "10.1016/j.neunet.2026.109734": {
+    "reason": "not-oa",
+    "note": "出版社正式全文已核验，原件保留本地。公开站提供 DOI。",
+    "date": "2026-11-30",
+    "source_pdf_sha256": "381773080b73e44664f85b00cbf1637999d0f271f9536e569631947f409ac724",
+    "evidence": "skill-runs/organize_2026-11-30/delivery_review/integrated.json",
+    "license": "未确认可公开托管的无机构标记副本"
   }
 }
