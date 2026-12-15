@@ -20,6 +20,8 @@ CULTIVATION = re.compile(
     r"pepper|eggplant|cassava|tea plants?|horticultur\w*|plantations?|cultivars?|"
     r"plant[- ]phenotyp\w*|fruit[- ](?:picking|counting|harvest\w*)|"
     r"precision agriculture|smart farm(?:ing|s)?|agricultural robots?|"
+    r"agricultural water(?: management)?|agro[- ]?ecosystems?|agricultural (?:land|landscape|field)s?|"
+    r"(?:crop|plant|predictive|genomic)[- ]breeding|crop improvement|"
     r"controlled[- ]environment agriculture|vertical farm(?:ing|s)?)\b",
     re.I,
 )
@@ -30,10 +32,10 @@ IMAGE_CROP = re.compile(
 )
 COMPUTING = re.compile(
     r"\b(?:artificial intelligence|(?:deep|machine|reinforcement|transfer|federated|"
-    r"self[- ]supervised) learning|neural networks?|transformers?|large language models?|llms?|xgboost|"
+    r"self[- ]supervised)[- ]learning|neural networks?|transformers?|large language models?|llms?|xgboost|"
     r"computer vision|machine vision|(?:image|semantic|instance|point[- ]cloud) segmentation|"
     r"object detection|algorithm\w*|computer[- ]simulat\w*|process[- ]based model\w*|"
-    r"(?:crop|plant) growth model\w*|genomic prediction|digital twin\w*|"
+    r"(?:crop|plant) growth model\w*|genomic predict\w*|digital twin\w*|"
     r"remotely sensed|remote sensing|satellite|sentinel[- ]?[12]|landsat|"
     r"multispectral|hyperspectral|spectral ind(?:ex|ices)|lidar|unmanned aerial|drones?|uavs?|"
     r"robot\w*|autonomous|automate\w*|automation|sensor\w*|internet of things|"
