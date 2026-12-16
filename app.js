@@ -123,6 +123,8 @@
 
   function paperUrl(p) {
     if (p.link) return p.link;
+    const jmlr = String(p.doi || "").match(/^jmlr:(v\d+\/[-._a-z0-9]+)$/i);
+    if (jmlr) return "https://jmlr.org/papers/" + jmlr[1] + ".html";
     if (p.doi) return "https://doi.org/" + p.doi;
     if (p.arxiv) return "https://arxiv.org/abs/" + p.arxiv;
     return "";

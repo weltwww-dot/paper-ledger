@@ -107,7 +107,9 @@
     const arxiv =
       (String(basic).match(/arXiv[:：#\s]*(\d{4}\.\d{4,5}(v\d+)?)/i) || [])[1] || "";
     const doi =
-      (String(basic).match(/10\.\d{4,9}\/[-._;()/:A-Z0-9]+/i) || [])[0] || "";
+      (String(basic).match(/10\.\d{4,9}\/[-._;()/:A-Z0-9]+/i) ||
+        String(basic).match(/\bjmlr:v\d+\/[-._A-Z0-9]+/i) || [])[0] || "";
+    const jmlrMatch = doi.match(/^jmlr:(v\d+\/[-._A-Z0-9]+)$/i);
     const pdf =
       (String(basic).match(/\[([^\]]+\.pdf)\]\(\s*([^)\s]+)\s*\)/i) || [])[2] ||
       (String(basic).match(/https?:\/\/\S+\.pdf/i) || [])[0] ||
@@ -124,7 +126,13 @@
       doi,
       arxiv,
       pdf,
-      link: arxiv ? "https://arxiv.org/abs/" + arxiv : doi ? "https://doi.org/" + doi : "",
+      link: arxiv
+        ? "https://arxiv.org/abs/" + arxiv
+        : jmlrMatch
+          ? "https://jmlr.org/papers/" + jmlrMatch[1] + ".html"
+          : doi
+            ? "https://doi.org/" + doi
+            : "",
       direction: normalizeDirection(pickLine(basic, "研究方向")),
       summary: s["一句话概括"] || "",
       question: s["问题与动机"] || "",
